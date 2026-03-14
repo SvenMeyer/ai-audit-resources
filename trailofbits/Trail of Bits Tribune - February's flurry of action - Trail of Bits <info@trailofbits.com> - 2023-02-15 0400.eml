@@ -1,0 +1,2101 @@
+Return-Path: <bounce-mc.us4_8364337.16459845-5e7dc615ff@mail63.atl91.mcsv.net>
+Authentication-Results:  kundenserver.de; dkim=pass header.i=info@trailofbits.com
+Received: from mail63.atl91.mcsv.net ([198.2.130.63]) by
+ mx.emig.kundenserver.de (mxeue011 [212.227.15.40]) with ESMTPS (Nemesis) id
+ 1N4QTe-1oSp3b1G6w-011VOT for <eventbrite_shopping@svenmeyer.de>; Tue, 14 Feb
+ 2023 18:00:29 +0100
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=trailofbits.com;
+	s=k1; t=1676394027; x=1676451627; i=info@trailofbits.com;
+	bh=P0rFkUsa3C5IkWOY/ff2pKzgcWIbxiEse97PiFbhbSY=;
+	h=Subject:From:Reply-To:To:Date:Message-ID:X-MC-User:Feedback-ID:
+	 List-ID:List-Unsubscribe:List-Unsubscribe-Post:Content-Type:
+	 MIME-Version:CC:Date:Subject:From;
+	b=KjaVcR5z1FywKDVg70xMm7ZwMVgKqvNPGYogxLPbb+hvMwN+aJwhBWT46vCMEDLyA
+	 ocpHJw/pQPk/RFnnrNjbEQkqsVYlALZsKtATadZDGHVO2xJ/4k2TQTFiq81AnWvLQS
+	 WM1eV2+mIKXuEifPACs0vB1ufB3lFGKFKWdeboQM=
+Received: from localhost (localhost [127.0.0.1])
+	by mail63.atl91.mcsv.net (Mailchimp) with ESMTP id 4PGSBg5YM3zlyY58
+	for <eventbrite_shopping@svenmeyer.de>; Tue, 14 Feb 2023 17:00:27 +0000 (GMT)
+Subject: =?utf-8?Q?Trail=20of=20Bits=20Tribune=20=2D=20February=27s=20flurry=20of=20action?=
+From: =?utf-8?Q?Trail=20of=20Bits?= <info@trailofbits.com>
+Reply-To: =?utf-8?Q?Trail=20of=20Bits?= <info@trailofbits.com>
+To: <eventbrite_shopping@svenmeyer.de>
+Date: Tue, 14 Feb 2023 17:00:15 +0000
+Message-ID: <3c3cd5fe83443b48332fb203f.5e7dc615ff.20230214170010.20cdd99af2.aac38473@mail63.atl91.mcsv.net>
+X-Mailer: Mailchimp Mailer - **CID20cdd99af25e7dc615ff**
+X-Campaign: mailchimp3c3cd5fe83443b48332fb203f.20cdd99af2
+X-campaignid: mailchimp3c3cd5fe83443b48332fb203f.20cdd99af2
+X-Report-Abuse: Please report abuse for this campaign here: https://mailchimp.com/contact/abuse/?u=3c3cd5fe83443b48332fb203f&id=20cdd99af2&e=5e7dc615ff
+X-MC-User: 3c3cd5fe83443b48332fb203f
+Feedback-ID: 8364337:8364337.16459845:us4:mc
+List-ID: 3c3cd5fe83443b48332fb203fmc list <3c3cd5fe83443b48332fb203f.35909.list-id.mcsv.net>
+Precedence: bulk
+X-Accounttype: pd
+List-Unsubscribe: <https://trailofbits.us4.list-manage.com/unsubscribe?u=3c3cd5fe83443b48332fb203f&id=ec54fc0dbd&e=5e7dc615ff&c=20cdd99af2>, <mailto:unsubscribe-mc.us4_3c3cd5fe83443b48332fb203f.20cdd99af2-5e7dc615ff@unsubscribe.mailchimpapp.net?subject=unsubscribe>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Content-Type: multipart/alternative; boundary="_----------=_MCPart_872061035"
+MIME-Version: 1.0
+Envelope-To: <eventbrite_shopping@svenmeyer.de>
+X-Spam-Flag: NO
+UI-InboundReport: notjunk:1;M01:P0:ii0WE7UXRGg=;7DbCl9+r/dsCzlncELx/NpcNvkej
+ 5IGSdm9pvcDaqykIqZzjVF0VxnuNNY5WxtnwmcA9pjBdACm3J7Z49Vs4Is1L62W42N0RO2IXM
+ +gmQmJuyi3dVqILC8TYC/I1ABrO2MQWE1zV2EcO4N9iom2JT/bwvUNenBehxWt+fw/pQ0tR2Y
+ oVlS2IUgvlTOA/18RpAlW1Ki7EqZGu9O7iw5Y4/4Z7JuTNwHeUaS59G982DLRIbtnaHBQsnHJ
+ 0ODAtzLxkWgp89vPmNfd8tzt8Xv7BBOVbKuouZWGdFjOLuRVBIAKPSvwsegeXJTKMJCl87nH/
+ Yr6B1eXO4P2a2euD0tg7Qk3B6BvkRpp5y9iny7sAEpinQxWvboXiRj9Zjvo0ehIHlXvJZAbSK
+ c7f5GcIQtvniAr8Rux30N/MicbbDDuhTCq3JXvCKwFpNr1ajNpOov805xSPebrADDXq5jqqgZ
+ wxGxy5EkPFeQyHqc12SLA4gXSN5P+4YgudlMRu9tgoBtI/jQDH88on+k+L4EPHVd9wz7jwQiK
+ pb5vMiO7uvjcONNgE39W0kvuQE0Xq6kpQUO9LRIbfMzcEpxjn6l///C4GSkiZjY1EkICrP9VW
+ s5Gy5tx5J9OlZ/s+39sOsfC43n35W8LDkuoRCuf/m0447TZZCkYlDWhaOQLjIBXYWPrD+SmUH
+ 70ydjMQiLZ6Zq8hmcNQoM9zFkpVFcaVsShfvdGlgW1Fja78W8NkcSGSsBIurRM9xNoCrBzXzd
+ q5jJz5/pHG0+APHdLm9ZdX1MQPqnaB65wAS42PObTbzYL9i7Cu59yWTiPexNyjHtmIVka4noJ
+ XsSBXeC6Egun6Xu+ZRHZBYGMuwuEsNJsEED3z9AcquHgWaAfmAFYc1LZJaOZW1FI/A38JWbLL
+ UiYeWLPwZ9TIpSvRrddi1uOHxk+0BeVnjd8jq4l1bk+W9V7vOKeodycp9/Z8+ncz97PGOv7b9
+ UqyjA7GZGYRYbhzbPeInVCvuOMEpDOpBjGbFTtooOkHH8Zp+35pTRaZsWX9GM9D6GM1iGoNK5
+ FBQtozN+e1PsCwmxcJW0cr+43Vvskc6glmIs2mzhIXlCgabkooZu8bEUvdu01rBxhjGZsL2vQ
+ wrmVQfbBbjluxYWjsENJ8TkaVo4NhCZpPZ1NySsOW1nPZ8DfJ6YqbfsuVIWfdS/K7S7avm4cI
+ 2BQsRNXwXkdEVg07Gs/Ws6YrZXMVkJUHAvsWaJ2sxthdpxtmg/Um5N609Ttkb8pJBdtcPWQ0z
+ EyIHINGP+IE9muhbgDyld98KvbaotER6kYcY+GKzK9RuheVQDnGomrxBFH5bE0WMp6iajTg4B
+ jFJMFxcslQRDYiXApgnVlpVNiqlCAipZ1aMWITOEHupvv7Lp5W21jz/e1VALS49DNB1KS7bMQ
+ Ly/8caGUNjB5eHWGd9CfGOd21u7TbKPqqP3kN68dzI8LtBk2Y0Ci0qqPW3+iGoie/G15PZhVT
+ A9+MlkPMnPcQ1JBl3lB1zoszJJPR2u+0gR0nkM2HVGlPfguqQ0vmQg8hhLsW8NiWoawJ34n67
+ HnTr7YoTIHunSTqkN4N3JOf4f2232LJJ4Cfen81TdOHmTuvjljcQ5d0fRIIZ3VuLzI7WPKjjO
+ x7PHkBGPClKzxcEoevkiIMKsvMt0OfMr3recTSGvg0lIO+3BPvutLHUg48O6iBdJnAWqUrPo/
+ UGz8S5XGny/Pwc4mHGxY2zwh6sf8k1bYlmeqSsYRn17UPphUqX850shwfBeaq7n9ugQl2lYAD
+ fQntgNV8xlCd//iBJ74n3Byh3AHtkW5av7t//afj6CjYMuVILPu9F6fR6pV7BjWMpm7PzblC+
+ b3AXj8IDwCWpk/cDq6amavFCq2dvjchNYj+KEQsHdxb/iqhGJ54rZXIwzhBFiRvhobmX/ryWu
+ aYhodcz1R6vkbBT8kfyj+J6Y0W/jKtYeLGyjBYIvbwPNt6xOLjeNfTXzoDVHc7bX3+KmoJOTG
+ craSA5vE962XeH/MtzVKW8uBW29u7evVpO0S7SUbbAnW82JBCYI9FNkbhq+Xk+RMM51Y13hDD
+ r7osJ849PINpcM0LMSNgZJzDbk6uMCoUsAHAiD/d3+UTZYM3RoZVcMeqBqKpX8MaVOHAm6MIs
+ A9AyZRIy7e9jD3vce4cQxReKf91QCBiC4LH/3aVUOnRzqAMs8oCOsTV/3K3vNfrZcw9lL/lfr
+ LgrtST7s4/nRPj1qTeRuJEqDZE+SWsa5AO1OHOPGFXYYayWYKz2gDmmMfk41KQNLSn7Y8Rn6M
+ lY4gM3Mii0StF4Sc55vNRWxmRalbvvnB4bibITRMjDBmXDtlykeHI1w5m6ZNjNft1Ri0C5qq1
+ pgqqga6dI0IF9mY6JesiotK/IVgw/tLlLcMa6yEuyzYVItFIVDniKrwztFTNuqo/TTPyOq2QQ
+ Ayn1qpnMwGSluv5AS5XDlhoKruKu5Ln3nYlu+G7Myzab6O/g2pEWxPfeah9JpbvB4sDITk1fS
+ dov7S0VGWCt7j3UNvGEw2fmrbQV8PLqw9z3ENw6aktrJD+dSnA
+
+This is a multi-part message in MIME format
+
+--_----------=_MCPart_872061035
+Content-Type: text/plain; charset="utf-8"; format="fixed"
+Content-Transfer-Encoding: quoted-printable
+
+We=E2=80=99ve hit the ground running to start the year!=C2=A0
+
+
+** Trail of Bits Tribune
+February 2023
+------------------------------------------------------------
+We've hit the ground running to start the year! We want to keep you up to=
+ date with all the things we've been working on over the past month=2C inc=
+luding Empire Hacking (https://www.meetup.com/empire-hacking/) 's first in=
+-person event in three years! Let's take a look at some highlights.
+
+
+** The past month in talk and text
+------------------------------------------------------------
+* Our work on Sigstore (https://www.sigstore.dev/) keeps rolling along. We=
+ announced the first stable release (https://github.com/sigstore/sigstore-=
+python/releases/tag/v1.0.0) of sigstore-python (https://github.com/sigstor=
+e/sigstore-python) =2C a client implementation that we=E2=80=99ve been dev=
+eloping for nearly a year!
+* The Microsoft Windows team we highlighted last month has released its fi=
+rst tool. RPC Investigator (https://blog.trailofbits.com/2023/01/17/rpc-in=
+vestigator-microsoft-windows-remote-procedure-call/) allows researchers to=
+ explore RPC clients and servers on Windows. We feel this will make it eas=
+ier for security practitioners to explore and understand this prolific com=
+munication technology.
+* Our CEO Dan Guido was on the Risky Business podcast (https://risky.biz/R=
+B690/) =2C talking about vulnerability disclosure and our work around disc=
+losing exploits using zero-knowledge proofs.
+* Laura Bauman detailed her work on prototyping an eBPF harness (https://b=
+log.trailofbits.com/2023/01/19/ebpf-verifier-harness/) that improves the t=
+estability of the eBPF verifier. Using eBPF is a CI / CD nightmare=2C so s=
+he developed a harness to execute the eBPF verifier outside of the running=
+ kernel.
+* Max Ammann publicly disclosed four vulnerabilities that affect wolfSSL (=
+https://blog.trailofbits.com/2023/01/12/wolfssl-vulnerabilities-tlspuffin-=
+fuzzing-ssh/) that were found during work to develop a novel protocol fuzz=
+er=2C tlspuffin (https://github.com/tlspuffin/tlspuffin) .
+* Maciej Domanski writes (https://blog.trailofbits.com/2023/02/14/curl-aud=
+it-fuzzing-libcurl-command-line-interface/) how a joke amongst the team sp=
+arked an idea to fuzz cURL=E2=80=99s command-line interface. It actually u=
+ncovered several memory corruption bugs!
+
+Come work with us!
+
+We expect to keep adding remarkable talent throughout the year. Here are s=
+ome of the open roles we have at Trail of Bits:
+* Research Operations Director (https://boards.greenhouse.io/trailofbits/j=
+obs/4012276006) : This is a project-focused role whose mission is to ensur=
+e that all initiatives are broken into timelines=2C milestones=2C and deli=
+verables.
+* Security Consultant=2C Application Security (https://boards.greenhouse.i=
+o/trailofbits/jobs/4011606006) : This role is part of a small team that re=
+views code=2C performs architecture reviews=2C and provides security analy=
+sis for low-level=2C high-assurance software in the finance=2C technology=
+=2C defense=2C and blockchain industries.
+
+Apply for these positions or search through our full catalog of openings o=
+n our career page (https://www.trailofbits.com/careers) .
+
+Show me the code
+
+Here are the tools we=E2=80=99ve released since our last newsletter:
+* A new Slither (https://github.com/crytic/slither/releases/tag/0.9.2) rel=
+ease integrates codex via two features:
++ slither-documentation=2C a tool to auto-generate natspec for every funct=
+ion.
++ the codex detector=2C which uses GPT3 to find vulnerabilities. This dete=
+ctor is not run by default and requires an explicit opt-in by using the --=
+codex flag.
+
+This release also contains two new detectors=2C refinements to existing de=
+tectors=2C improvements for Solidity features=2C and several other big fix=
+es.
+* Echidna 2.0.5 (https://github.com/crytic/echidna/releases/tag/v2.0.5) is=
+ out - you can now use the prank cheat code that we recently added to hevm=
+ (https://github.com/ethereum/hevm/pull/167) . It lets you override the ms=
+g.sender value for the next external call.
+* Two updates to Dylint (https://github.com/trailofbits/dylint) =2C our Ru=
+st linting tool. These updates contain bug fixes.
+* The aforementioned RPC Investigator (https://github.com/trailofbits/RpcI=
+nvestigator) .
+
+Don=E2=80=99t forget: we are always pushing updates to tools we=E2=80=99ve=
+ already released! Be sure to check out our entire library on GitHub (http=
+s://github.com/trailofbits) .
+Where we=E2=80=99ve been
+
+Our Dominik Czarnota gave a talk at the FOSDEM conference in Brussels abou=
+t Pwndbg (https://fosdem.org/2023/schedule/event/pwndbg/) =2C a GDB plugin=
+ for reverse engineering and binary exploitation. You can learn more about=
+ the tool on its GitHub repository (https://github.com/pwndbg/pwndbg) .
+
+Where we're going
+
+Our first in-person Empire Hacking (https://www.empirehacking.nyc/) techni=
+cal event of the year is going to be held on Wednesday=2C February 15. We=
+ are going to have three talks from Trail of Bits engineers:
+* William Woodruff will provide an in-depth review of the Microsoft Window=
+s codesigning ("Authenticode") ecosystem=2C discuss Trail of Bits' open-so=
+urce implementation of Authenticode=2C introduce a new set of Rust librari=
+es and tools  which can parse and analyze Windows' proprietary Certificate=
+ Trust Lists format.
+* Jim Miller will discuss multi-party computation (MPC) and threshold cryp=
+tography=2C which are protocols used for key management. He will explain t=
+heir advantages as well as the risks and potential implementation errors t=
+hat could lead to catastrophic consequences.
+* Ian Smith will demo a tool that performs type inference on binaries stat=
+ically. He will also include examples on how it can improve reverse engine=
+ering workflows=2C and prior ad-hoc approaches to this type of analysis.
+
+If you would like to attend=2C please join our Meetup (https://www.meetup.=
+com/empire-hacking/) .
+
+
+** Pet of the Month
+------------------------------------------------------------
+This is Sadie=2C camouflaging herself from our sales engineer Jacob Kitche=
+l.
+
+
+** Thanks for reading!
+------------------------------------------------------------
+
+=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D
+** Facebook (http://www.facebook.com)
+** Twitter (http://www.twitter.com/)
+** Link (http://www.instagram.com/)
+** Website (http://mailchimp.com)
+Copyright =C2=A9 2023 Trail of Bits=2C All rights reserved.
+
+Our mailing address is:
+85 Broad Street=2C Floor 17=2C New York=2C NY 10004
+
+Want to change how you receive these emails?
+You can ** update your preferences (https://trailofbits.us4.list-manage.co=
+m/profile?u=3D3c3cd5fe83443b48332fb203f&id=3Dec54fc0dbd&e=3D5e7dc615ff&c=3D2=
+0cdd99af2)
+or ** unsubscribe from this list (https://trailofbits.us4.list-manage.com/=
+unsubscribe?u=3D3c3cd5fe83443b48332fb203f&id=3Dec54fc0dbd&e=3D5e7dc615ff&c=
+=3D20cdd99af2)
+=2E
+--_----------=_MCPart_872061035
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!doctype html>
+<html xmlns=3D"http://www.w3.org/1999/xhtml" xmlns:v=3D"urn:schemas-micros=
+oft-com:vml" xmlns:o=3D"urn:schemas-microsoft-com:office:office">
+    <head>
+        <!-- NAME: TELL A STORY -->
+        <!--[if gte mso 15]>
+        <xml>
+            <o:OfficeDocumentSettings>
+            <o:AllowPNG/>
+            <o:PixelsPerInch>96</o:PixelsPerInch>
+            </o:OfficeDocumentSettings>
+        </xml>
+        <![endif]-->
+        <meta charset=3D"UTF-8">
+        <meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+        <meta name=3D"viewport" content=3D"width=3Ddevice-width=2C initial=
+-scale=3D1">
+        <title>Trail of Bits Tribune - February's flurry of action</title>
+
+    <style type=3D"text/css">
+=09=09p{
+=09=09=09margin:10px 0;
+=09=09=09padding:0;
+=09=09}
+=09=09table{
+=09=09=09border-collapse:collapse;
+=09=09}
+=09=09h1=2Ch2=2Ch3=2Ch4=2Ch5=2Ch6{
+=09=09=09display:block;
+=09=09=09margin:0;
+=09=09=09padding:0;
+=09=09}
+=09=09img=2Ca img{
+=09=09=09border:0;
+=09=09=09height:auto;
+=09=09=09outline:none;
+=09=09=09text-decoration:none;
+=09=09}
+=09=09body=2C#bodyTable=2C#bodyCell{
+=09=09=09height:100%;
+=09=09=09margin:0;
+=09=09=09padding:0;
+=09=09=09width:100%;
+=09=09}
+=09=09.mcnPreviewText{
+=09=09=09display:none !important;
+=09=09}
+=09=09#outlook a{
+=09=09=09padding:0;
+=09=09}
+=09=09img{
+=09=09=09-ms-interpolation-mode:bicubic;
+=09=09}
+=09=09table{
+=09=09=09mso-table-lspace:0pt;
+=09=09=09mso-table-rspace:0pt;
+=09=09}
+=09=09.ReadMsgBody{
+=09=09=09width:100%;
+=09=09}
+=09=09.ExternalClass{
+=09=09=09width:100%;
+=09=09}
+=09=09p=2Ca=2Cli=2Ctd=2Cblockquote{
+=09=09=09mso-line-height-rule:exactly;
+=09=09}
+=09=09a[href^=3Dtel]=2Ca[href^=3Dsms]{
+=09=09=09color:inherit;
+=09=09=09cursor:default;
+=09=09=09text-decoration:none;
+=09=09}
+=09=09p=2Ca=2Cli=2Ctd=2Cbody=2Ctable=2Cblockquote{
+=09=09=09-ms-text-size-adjust:100%;
+=09=09=09-webkit-text-size-adjust:100%;
+=09=09}
+=09=09.ExternalClass=2C.ExternalClass p=2C.ExternalClass td=2C.ExternalCla=
+ss div=2C.ExternalClass span=2C.ExternalClass font{
+=09=09=09line-height:100%;
+=09=09}
+=09=09a[x-apple-data-detectors]{
+=09=09=09color:inherit !important;
+=09=09=09text-decoration:none !important;
+=09=09=09font-size:inherit !important;
+=09=09=09font-family:inherit !important;
+=09=09=09font-weight:inherit !important;
+=09=09=09line-height:inherit !important;
+=09=09}
+=09=09.templateContainer{
+=09=09=09max-width:600px !important;
+=09=09}
+=09=09a.mcnButton{
+=09=09=09display:block;
+=09=09}
+=09=09.mcnImage=2C.mcnRetinaImage{
+=09=09=09vertical-align:bottom;
+=09=09}
+=09=09.mcnTextContent{
+=09=09=09word-break:break-word;
+=09=09}
+=09=09.mcnTextContent img{
+=09=09=09height:auto !important;
+=09=09}
+=09=09.mcnDividerBlock{
+=09=09=09table-layout:fixed !important;
+=09=09}
+=09=09h1{
+=09=09=09color:#222222;
+=09=09=09font-family:Helvetica;
+=09=09=09font-size:40px;
+=09=09=09font-style:normal;
+=09=09=09font-weight:bold;
+=09=09=09line-height:150%;
+=09=09=09letter-spacing:normal;
+=09=09=09text-align:center;
+=09=09}
+=09=09h2{
+=09=09=09color:#222222;
+=09=09=09font-family:Helvetica;
+=09=09=09font-size:34px;
+=09=09=09font-style:normal;
+=09=09=09font-weight:bold;
+=09=09=09line-height:150%;
+=09=09=09letter-spacing:normal;
+=09=09=09text-align:left;
+=09=09}
+=09=09h3{
+=09=09=09color:#444444;
+=09=09=09font-family:Helvetica;
+=09=09=09font-size:22px;
+=09=09=09font-style:normal;
+=09=09=09font-weight:bold;
+=09=09=09line-height:150%;
+=09=09=09letter-spacing:normal;
+=09=09=09text-align:left;
+=09=09}
+=09=09h4{
+=09=09=09color:#949494;
+=09=09=09font-family:Georgia;
+=09=09=09font-size:20px;
+=09=09=09font-style:italic;
+=09=09=09font-weight:normal;
+=09=09=09line-height:125%;
+=09=09=09letter-spacing:normal;
+=09=09=09text-align:left;
+=09=09}
+=09=09#templateHeader{
+=09=09=09background-color:#F7F7F7;
+=09=09=09background-image:url("https://mcusercontent.com/3c3cd5fe83443b483=
+32fb203f/images/2338664b-1af8-b212-e273-59cefbbb0fec.jpg");
+=09=09=09background-repeat:no-repeat;
+=09=09=09background-position:center;
+=09=09=09background-size:cover;
+=09=09=09border-top:0;
+=09=09=09border-bottom:0;
+=09=09=09padding-top:54px;
+=09=09=09padding-bottom:54px;
+=09=09}
+=09=09.headerContainer{
+=09=09=09background-color:transparent;
+=09=09=09background-image:none;
+=09=09=09background-repeat:no-repeat;
+=09=09=09background-position:center;
+=09=09=09background-size:cover;
+=09=09=09border-top:0;
+=09=09=09border-bottom:0;
+=09=09=09padding-top:0;
+=09=09=09padding-bottom:0;
+=09=09}
+=09=09.headerContainer .mcnTextContent=2C.headerContainer .mcnTextContent=
+ p{
+=09=09=09color:#757575;
+=09=09=09font-family:Helvetica;
+=09=09=09font-size:16px;
+=09=09=09line-height:150%;
+=09=09=09text-align:left;
+=09=09}
+=09=09.headerContainer .mcnTextContent a=2C.headerContainer .mcnTextConten=
+t p a{
+=09=09=09color:#007C89;
+=09=09=09font-weight:normal;
+=09=09=09text-decoration:underline;
+=09=09}
+=09=09#templateBody{
+=09=09=09background-color:#FFFFFF;
+=09=09=09background-image:none;
+=09=09=09background-repeat:no-repeat;
+=09=09=09background-position:center;
+=09=09=09background-size:cover;
+=09=09=09border-top:0;
+=09=09=09border-bottom:0;
+=09=09=09padding-top:27px;
+=09=09=09padding-bottom:54px;
+=09=09}
+=09=09.bodyContainer{
+=09=09=09background-color:transparent;
+=09=09=09background-image:none;
+=09=09=09background-repeat:no-repeat;
+=09=09=09background-position:center;
+=09=09=09background-size:cover;
+=09=09=09border-top:0;
+=09=09=09border-bottom:0;
+=09=09=09padding-top:0;
+=09=09=09padding-bottom:0;
+=09=09}
+=09=09.bodyContainer .mcnTextContent=2C.bodyContainer .mcnTextContent p{
+=09=09=09color:#757575;
+=09=09=09font-family:Helvetica;
+=09=09=09font-size:16px;
+=09=09=09line-height:150%;
+=09=09=09text-align:left;
+=09=09}
+=09=09.bodyContainer .mcnTextContent a=2C.bodyContainer .mcnTextContent p=
+ a{
+=09=09=09color:#007C89;
+=09=09=09font-weight:normal;
+=09=09=09text-decoration:underline;
+=09=09}
+=09=09#templateFooter{
+=09=09=09background-color:#10181f;
+=09=09=09background-image:none;
+=09=09=09background-repeat:no-repeat;
+=09=09=09background-position:center;
+=09=09=09background-size:cover;
+=09=09=09border-top:0;
+=09=09=09border-bottom:0;
+=09=09=09padding-top:45px;
+=09=09=09padding-bottom:63px;
+=09=09}
+=09=09.footerContainer{
+=09=09=09background-color:transparent;
+=09=09=09background-image:none;
+=09=09=09background-repeat:no-repeat;
+=09=09=09background-position:center;
+=09=09=09background-size:cover;
+=09=09=09border-top:0;
+=09=09=09border-bottom:0;
+=09=09=09padding-top:0;
+=09=09=09padding-bottom:0;
+=09=09}
+=09=09.footerContainer .mcnTextContent=2C.footerContainer .mcnTextContent=
+ p{
+=09=09=09color:#FFFFFF;
+=09=09=09font-family:Helvetica;
+=09=09=09font-size:12px;
+=09=09=09line-height:150%;
+=09=09=09text-align:center;
+=09=09}
+=09=09.footerContainer .mcnTextContent a=2C.footerContainer .mcnTextConten=
+t p a{
+=09=09=09color:#FFFFFF;
+=09=09=09font-weight:normal;
+=09=09=09text-decoration:underline;
+=09=09}
+=09@media only screen and (min-width:768px){
+=09=09.templateContainer{
+=09=09=09width:600px !important;
+=09=09}
+
+}=09@media only screen and (max-width: 480px){
+=09=09body=2Ctable=2Ctd=2Cp=2Ca=2Cli=2Cblockquote{
+=09=09=09-webkit-text-size-adjust:none !important;
+=09=09}
+
+}=09@media only screen and (max-width: 480px){
+=09=09body{
+=09=09=09width:100% !important;
+=09=09=09min-width:100% !important;
+=09=09}
+
+}=09@media only screen and (max-width: 480px){
+=09=09.mcnRetinaImage{
+=09=09=09max-width:100% !important;
+=09=09}
+
+}=09@media only screen and (max-width: 480px){
+=09=09.mcnImage{
+=09=09=09width:100% !important;
+=09=09}
+
+}=09@media only screen and (max-width: 480px){
+=09=09.mcnCartContainer=2C.mcnCaptionTopContent=2C.mcnRecContentContainer=
+=2C.mcnCaptionBottomContent=2C.mcnTextContentContainer=2C.mcnBoxedTextCont=
+entContainer=2C.mcnImageGroupContentContainer=2C.mcnCaptionLeftTextContent=
+Container=2C.mcnCaptionRightTextContentContainer=2C.mcnCaptionLeftImageCon=
+tentContainer=2C.mcnCaptionRightImageContentContainer=2C.mcnImageCardLeftT=
+extContentContainer=2C.mcnImageCardRightTextContentContainer=2C.mcnImageCa=
+rdLeftImageContentContainer=2C.mcnImageCardRightImageContentContainer{
+=09=09=09max-width:100% !important;
+=09=09=09width:100% !important;
+=09=09}
+
+}=09@media only screen and (max-width: 480px){
+=09=09.mcnBoxedTextContentContainer{
+=09=09=09min-width:100% !important;
+=09=09}
+
+}=09@media only screen and (max-width: 480px){
+=09=09.mcnImageGroupContent{
+=09=09=09padding:9px !important;
+=09=09}
+
+}=09@media only screen and (max-width: 480px){
+=09=09.mcnCaptionLeftContentOuter .mcnTextContent=2C.mcnCaptionRightConten=
+tOuter .mcnTextContent{
+=09=09=09padding-top:9px !important;
+=09=09}
+
+}=09@media only screen and (max-width: 480px){
+=09=09.mcnImageCardTopImageContent=2C.mcnCaptionBottomContent:last-child .=
+mcnCaptionBottomImageContent=2C.mcnCaptionBlockInner .mcnCaptionTopContent=
+:last-child .mcnTextContent{
+=09=09=09padding-top:18px !important;
+=09=09}
+
+}=09@media only screen and (max-width: 480px){
+=09=09.mcnImageCardBottomImageContent{
+=09=09=09padding-bottom:9px !important;
+=09=09}
+
+}=09@media only screen and (max-width: 480px){
+=09=09.mcnImageGroupBlockInner{
+=09=09=09padding-top:0 !important;
+=09=09=09padding-bottom:0 !important;
+=09=09}
+
+}=09@media only screen and (max-width: 480px){
+=09=09.mcnImageGroupBlockOuter{
+=09=09=09padding-top:9px !important;
+=09=09=09padding-bottom:9px !important;
+=09=09}
+
+}=09@media only screen and (max-width: 480px){
+=09=09.mcnTextContent=2C.mcnBoxedTextContentColumn{
+=09=09=09padding-right:18px !important;
+=09=09=09padding-left:18px !important;
+=09=09}
+
+}=09@media only screen and (max-width: 480px){
+=09=09.mcnImageCardLeftImageContent=2C.mcnImageCardRightImageContent{
+=09=09=09padding-right:18px !important;
+=09=09=09padding-bottom:0 !important;
+=09=09=09padding-left:18px !important;
+=09=09}
+
+}=09@media only screen and (max-width: 480px){
+=09=09.mcpreview-image-uploader{
+=09=09=09display:none !important;
+=09=09=09width:100% !important;
+=09=09}
+
+}=09@media only screen and (max-width: 480px){
+=09=09h1{
+=09=09=09font-size:30px !important;
+=09=09=09line-height:125% !important;
+=09=09}
+
+}=09@media only screen and (max-width: 480px){
+=09=09h2{
+=09=09=09font-size:26px !important;
+=09=09=09line-height:125% !important;
+=09=09}
+
+}=09@media only screen and (max-width: 480px){
+=09=09h3{
+=09=09=09font-size:20px !important;
+=09=09=09line-height:150% !important;
+=09=09}
+
+}=09@media only screen and (max-width: 480px){
+=09=09h4{
+=09=09=09font-size:18px !important;
+=09=09=09line-height:150% !important;
+=09=09}
+
+}=09@media only screen and (max-width: 480px){
+=09=09.mcnBoxedTextContentContainer .mcnTextContent=2C.mcnBoxedTextContent=
+Container .mcnTextContent p{
+=09=09=09font-size:14px !important;
+=09=09=09line-height:150% !important;
+=09=09}
+
+}=09@media only screen and (max-width: 480px){
+=09=09.headerContainer .mcnTextContent=2C.headerContainer .mcnTextContent=
+ p{
+=09=09=09font-size:16px !important;
+=09=09=09line-height:150% !important;
+=09=09}
+
+}=09@media only screen and (max-width: 480px){
+=09=09.bodyContainer .mcnTextContent=2C.bodyContainer .mcnTextContent p{
+=09=09=09font-size:16px !important;
+=09=09=09line-height:150% !important;
+=09=09}
+
+}=09@media only screen and (max-width: 480px){
+=09=09.footerContainer .mcnTextContent=2C.footerContainer .mcnTextContent=
+ p{
+=09=09=09font-size:14px !important;
+=09=09=09line-height:150% !important;
+=09=09}
+
+}</style><!--[if !mso]><!--><link href=3D"https://fonts.googleapis.com/cs=
+s?family=3DOpen+Sans:400=2C400i=2C700=2C700i" rel=3D"stylesheet"><!--<![e=
+ndif]--></head>
+    <body style=3D"height: 100%;margin: 0;padding: 0;width: 100%;-ms-text-=
+size-adjust: 100%;-webkit-text-size-adjust: 100%;">
+        <!--
+-->
+        <!--[if !gte mso 9]><!----><span class=3D"mcnPreviewText" style=
+=3D"display:none; font-size:0px; line-height:0px; max-height:0px; max-widt=
+h:0px; opacity:0; overflow:hidden; visibility:hidden; mso-hide:all;">We=E2=
+=80=99ve hit the ground running to start the year!=C2=A0</span><!--<![end=
+if]-->
+        <!--
+-->
+        <center>
+            <table align=3D"center" border=3D"0" cellpadding=3D"0" cellspa=
+cing=3D"0" height=3D"100%" width=3D"100%" id=3D"bodyTable" style=3D"border=
+-collapse: collapse;mso-table-lspace: 0pt;mso-table-rspace: 0pt;-ms-text-s=
+ize-adjust: 100%;-webkit-text-size-adjust: 100%;height: 100%;margin: 0;pad=
+ding: 0;width: 100%;">
+                <tr>
+                    <td align=3D"center" valign=3D"top" id=3D"bodyCell" st=
+yle=3D"mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-te=
+xt-size-adjust: 100%;height: 100%;margin: 0;padding: 0;width: 100%;">
+                        <!-- BEGIN TEMPLATE // -->
+                        <table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" width=3D"100%" style=3D"border-collapse: collapse;mso-table-lspace:=
+ 0pt;mso-table-rspace: 0pt;-ms-text-size-adjust: 100%;-webkit-text-size-ad=
+just: 100%;">
+                            <tr>
+                                <td align=3D"center" valign=3D"top" id=3D"=
+templateHeader" data-template-container=3D"" style=3D"background:#F7F7F7 u=
+rl(&quot;https://mcusercontent.com/3c3cd5fe83443b48332fb203f/images/233866=
+4b-1af8-b212-e273-59cefbbb0fec.jpg&quot;) no-repeat center/cover;mso-line-=
+height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust:=
+ 100%;background-color: #F7F7F7;background-image: url(https://mcuserconten=
+t.com/3c3cd5fe83443b48332fb203f/images/2338664b-1af8-b212-e273-59cefbbb0fe=
+c.jpg);background-repeat: no-repeat;background-position: center;background=
+-size: cover;border-top: 0;border-bottom: 0;padding-top: 54px;padding-bott=
+om: 54px;">
+                                    <!--[if (gte mso 9)|(IE)]>
+                                    <table align=3D"center" border=3D"0" c=
+ellspacing=3D"0" cellpadding=3D"0" width=3D"600" style=3D"width:600px;">
+                                    <tr>
+                                    <td align=3D"center" valign=3D"top" wi=
+dth=3D"600" style=3D"width:600px;">
+                                    <![endif]-->
+                                    <table align=3D"center" border=3D"0" c=
+ellpadding=3D"0" cellspacing=3D"0" width=3D"100%" class=3D"templateContain=
+er" style=3D"border-collapse: collapse;mso-table-lspace: 0pt;mso-table-rsp=
+ace: 0pt;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;max-wid=
+th: 600px !important;">
+                                        <tr>
+                                            <td valign=3D"top" class=3D"he=
+aderContainer" style=3D"background:transparent none no-repeat center/cover=
+;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-siz=
+e-adjust: 100%;background-color: transparent;background-image: none;backgr=
+ound-repeat: no-repeat;background-position: center;background-size: cover;=
+border-top: 0;border-bottom: 0;padding-top: 0;padding-bottom: 0;"><table b=
+order=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" class=3D"mc=
+nImageBlock" style=3D"min-width: 100%;border-collapse: collapse;mso-table-=
+lspace: 0pt;mso-table-rspace: 0pt;-ms-text-size-adjust: 100%;-webkit-text-=
+size-adjust: 100%;">
+    <tbody class=3D"mcnImageBlockOuter">
+            <tr>
+                <td valign=3D"top" style=3D"padding: 9px;mso-line-height-r=
+ule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;" c=
+lass=3D"mcnImageBlockInner">
+                    <table align=3D"left" width=3D"100%" border=3D"0" cell=
+padding=3D"0" cellspacing=3D"0" class=3D"mcnImageContentContainer" style=
+=3D"min-width: 100%;border-collapse: collapse;mso-table-lspace: 0pt;mso-ta=
+ble-rspace: 0pt;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;=
+">
+                        <tbody><tr>
+                            <td class=3D"mcnImageContent" valign=3D"top" s=
+tyle=3D"padding-right: 9px;padding-left: 9px;padding-top: 0;padding-bottom=
+: 0;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-=
+size-adjust: 100%;">
+
+
+                                        <img align=3D"left" alt=3D"" src=
+=3D"https://mcusercontent.com/3c3cd5fe83443b48332fb203f/images/2004b874-cf=
+8c-b11f-d138-972146ef3d57.png" width=3D"157.92000000000002" style=3D"max-w=
+idth: 1332px;padding-bottom: 0;display: inline !important;vertical-align:=
+ bottom;border: 0;height: auto;outline: none;text-decoration: none;-ms-int=
+erpolation-mode: bicubic;" class=3D"mcnImage">
+
+
+                            </td>
+                        </tr>
+                    </tbody></table>
+                </td>
+            </tr>
+    </tbody>
+</table></td>
+                                        </tr>
+                                    </table>
+                                    <!--[if (gte mso 9)|(IE)]>
+                                    </td>
+                                    </tr>
+                                    </table>
+                                    <![endif]-->
+                                </td>
+                            </tr>
+                            <tr>
+                                <td align=3D"center" valign=3D"top" id=3D"=
+templateBody" data-template-container=3D"" style=3D"background:#FFFFFF non=
+e no-repeat center/cover;mso-line-height-rule: exactly;-ms-text-size-adjus=
+t: 100%;-webkit-text-size-adjust: 100%;background-color: #FFFFFF;backgroun=
+d-image: none;background-repeat: no-repeat;background-position: center;bac=
+kground-size: cover;border-top: 0;border-bottom: 0;padding-top: 27px;paddi=
+ng-bottom: 54px;">
+                                    <!--[if (gte mso 9)|(IE)]>
+                                    <table align=3D"center" border=3D"0" c=
+ellspacing=3D"0" cellpadding=3D"0" width=3D"600" style=3D"width:600px;">
+                                    <tr>
+                                    <td align=3D"center" valign=3D"top" wi=
+dth=3D"600" style=3D"width:600px;">
+                                    <![endif]-->
+                                    <table align=3D"center" border=3D"0" c=
+ellpadding=3D"0" cellspacing=3D"0" width=3D"100%" class=3D"templateContain=
+er" style=3D"border-collapse: collapse;mso-table-lspace: 0pt;mso-table-rsp=
+ace: 0pt;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;max-wid=
+th: 600px !important;">
+                                        <tr>
+                                            <td valign=3D"top" class=3D"bo=
+dyContainer" style=3D"background:transparent none no-repeat center/cover;m=
+so-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-=
+adjust: 100%;background-color: transparent;background-image: none;backgrou=
+nd-repeat: no-repeat;background-position: center;background-size: cover;bo=
+rder-top: 0;border-bottom: 0;padding-top: 0;padding-bottom: 0;"><table bor=
+der=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" class=3D"mcnT=
+extBlock" style=3D"min-width: 100%;border-collapse: collapse;mso-table-lsp=
+ace: 0pt;mso-table-rspace: 0pt;-ms-text-size-adjust: 100%;-webkit-text-siz=
+e-adjust: 100%;">
+    <tbody class=3D"mcnTextBlockOuter">
+        <tr>
+            <td valign=3D"top" class=3D"mcnTextBlockInner" style=3D"paddin=
+g-top: 9px;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webki=
+t-text-size-adjust: 100%;">
+              =09<!--[if mso]>
+=09=09=09=09<table align=3D"left" border=3D"0" cellspacing=3D"0" cellpaddi=
+ng=3D"0" width=3D"100%" style=3D"width:100%;">
+=09=09=09=09<tr>
+=09=09=09=09<![endif]-->
+=09=09=09
+=09=09=09=09<!--[if mso]>
+=09=09=09=09<td valign=3D"top" width=3D"600" style=3D"width:600px;">
+=09=09=09=09<![endif]-->
+                <table align=3D"left" border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" style=3D"max-width: 100%;min-width: 100%;border-collapse: col=
+lapse;mso-table-lspace: 0pt;mso-table-rspace: 0pt;-ms-text-size-adjust: 10=
+0%;-webkit-text-size-adjust: 100%;" width=3D"100%" class=3D"mcnTextContent=
+Container">
+                    <tbody><tr>
+
+                        <td valign=3D"top" class=3D"mcnTextContent" style=
+=3D"padding-top: 0;padding-right: 18px;padding-bottom: 9px;padding-left: 1=
+8px;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-=
+size-adjust: 100%;word-break: break-word;color: #757575;font-family: Helve=
+tica;font-size: 16px;line-height: 150%;text-align: left;">
+
+                            <h2 class=3D"null" style=3D"text-align: center=
+;display: block;margin: 0;padding: 0;color: #222222;font-family: Helvetica=
+;font-size: 34px;font-style: normal;font-weight: bold;line-height: 150%;le=
+tter-spacing: normal;"><span style=3D"font-family:open sans=2Chelvetica ne=
+ue=2Chelvetica=2Carial=2Csans-serif">Trail of Bits Tribune<br>
+<span style=3D"font-size:20px">February 2023</span></span></h2>
+
+                        </td>
+                    </tr>
+                </tbody></table>
+=09=09=09=09<!--[if mso]>
+=09=09=09=09</td>
+=09=09=09=09<![endif]-->
+
+=09=09=09=09<!--[if mso]>
+=09=09=09=09</tr>
+=09=09=09=09</table>
+=09=09=09=09<![endif]-->
+            </td>
+        </tr>
+    </tbody>
+</table><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"1=
+00%" class=3D"mcnTextBlock" style=3D"min-width: 100%;border-collapse: coll=
+apse;mso-table-lspace: 0pt;mso-table-rspace: 0pt;-ms-text-size-adjust: 100=
+%;-webkit-text-size-adjust: 100%;">
+    <tbody class=3D"mcnTextBlockOuter">
+        <tr>
+            <td valign=3D"top" class=3D"mcnTextBlockInner" style=3D"paddin=
+g-top: 9px;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webki=
+t-text-size-adjust: 100%;">
+              =09<!--[if mso]>
+=09=09=09=09<table align=3D"left" border=3D"0" cellspacing=3D"0" cellpaddi=
+ng=3D"0" width=3D"100%" style=3D"width:100%;">
+=09=09=09=09<tr>
+=09=09=09=09<![endif]-->
+=09=09=09
+=09=09=09=09<!--[if mso]>
+=09=09=09=09<td valign=3D"top" width=3D"600" style=3D"width:600px;">
+=09=09=09=09<![endif]-->
+                <table align=3D"left" border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" style=3D"max-width: 100%;min-width: 100%;border-collapse: col=
+lapse;mso-table-lspace: 0pt;mso-table-rspace: 0pt;-ms-text-size-adjust: 10=
+0%;-webkit-text-size-adjust: 100%;" width=3D"100%" class=3D"mcnTextContent=
+Container">
+                    <tbody><tr>
+
+                        <td valign=3D"top" class=3D"mcnTextContent" style=
+=3D"padding-top: 0;padding-right: 18px;padding-bottom: 9px;padding-left: 1=
+8px;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-=
+size-adjust: 100%;word-break: break-word;color: #757575;font-family: Helve=
+tica;font-size: 16px;line-height: 150%;text-align: left;">
+
+                            We've hit the ground running to start the year=
+! We want to keep you up to date with all the things we've been working on=
+ over the past month=2C including <a href=3D"https://trailofbits.us4.list-=
+manage.com/track/click?u=3D3c3cd5fe83443b48332fb203f&id=3D18182a1036&e=3D5e7dc615ff" target=3D"_blank" style=3D"mso-line-height-rule: exactly;-ms-t=
+ext-size-adjust: 100%;-webkit-text-size-adjust: 100%;color: #007C89;font-w=
+eight: normal;text-decoration: underline;">Empire Hacking</a>'s first in-p=
+erson event in three years! Let's take a look at some highlights.
+                        </td>
+                    </tr>
+                </tbody></table>
+=09=09=09=09<!--[if mso]>
+=09=09=09=09</td>
+=09=09=09=09<![endif]-->
+
+=09=09=09=09<!--[if mso]>
+=09=09=09=09</tr>
+=09=09=09=09</table>
+=09=09=09=09<![endif]-->
+            </td>
+        </tr>
+    </tbody>
+</table><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"1=
+00%" class=3D"mcnTextBlock" style=3D"min-width: 100%;border-collapse: coll=
+apse;mso-table-lspace: 0pt;mso-table-rspace: 0pt;-ms-text-size-adjust: 100=
+%;-webkit-text-size-adjust: 100%;">
+    <tbody class=3D"mcnTextBlockOuter">
+        <tr>
+            <td valign=3D"top" class=3D"mcnTextBlockInner" style=3D"paddin=
+g-top: 9px;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webki=
+t-text-size-adjust: 100%;">
+              =09<!--[if mso]>
+=09=09=09=09<table align=3D"left" border=3D"0" cellspacing=3D"0" cellpaddi=
+ng=3D"0" width=3D"100%" style=3D"width:100%;">
+=09=09=09=09<tr>
+=09=09=09=09<![endif]-->
+=09=09=09
+=09=09=09=09<!--[if mso]>
+=09=09=09=09<td valign=3D"top" width=3D"600" style=3D"width:600px;">
+=09=09=09=09<![endif]-->
+                <table align=3D"left" border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" style=3D"max-width: 100%;min-width: 100%;border-collapse: col=
+lapse;mso-table-lspace: 0pt;mso-table-rspace: 0pt;-ms-text-size-adjust: 10=
+0%;-webkit-text-size-adjust: 100%;" width=3D"100%" class=3D"mcnTextContent=
+Container">
+                    <tbody><tr>
+
+                        <td valign=3D"top" class=3D"mcnTextContent" style=
+=3D"padding-top: 0;padding-right: 18px;padding-bottom: 9px;padding-left: 1=
+8px;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-=
+size-adjust: 100%;word-break: break-word;color: #757575;font-family: Helve=
+tica;font-size: 16px;line-height: 150%;text-align: left;">
+
+                            <h1 class=3D"null" style=3D"text-align: left;d=
+isplay: block;margin: 0;padding: 0;color: #222222;font-family: Helvetica;f=
+ont-size: 40px;font-style: normal;font-weight: bold;line-height: 150%;lett=
+er-spacing: normal;"><span style=3D"font-size:24px">The past month in talk=
+ and text</span></h1>
+
+<ul>
+=09<li aria-level=3D"1" dir=3D"ltr" style=3D"mso-line-height-rule: exactly=
+;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;">
+=09<p dir=3D"ltr" role=3D"presentation" style=3D"margin: 10px 0;padding: 0=
+;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-siz=
+e-adjust: 100%;color: #757575;font-family: Helvetica;font-size: 16px;line-=
+height: 150%;text-align: left;">Our work on <a href=3D"https://trailofbits=
+=2Eus4.list-manage.com/track/click?u=3D3c3cd5fe83443b48332fb203f&id=3D9a0125=
+5fb4&e=3D5e7dc615ff" style=3D"mso-line-height-rule: exactly;-ms-text-size=
+-adjust: 100%;-webkit-text-size-adjust: 100%;color: #007C89;font-weight: n=
+ormal;text-decoration: underline;">Sigstore</a> keeps rolling along. We an=
+nounced the <a href=3D"https://trailofbits.us4.list-manage.com/track/click=
+?u=3D3c3cd5fe83443b48332fb203f&id=3D2972b5411e&e=3D5e7dc615ff" style=3D"m=
+so-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-=
+adjust: 100%;color: #007C89;font-weight: normal;text-decoration: underline=
+;">first stable release</a> of <a href=3D"https://trailofbits.us4.list-man=
+age.com/track/click?u=3D3c3cd5fe83443b48332fb203f&id=3Da1b3e55de0&e=3D5e7dc615ff" style=3D"mso-line-height-rule: exactly;-ms-text-size-adjust: 100%=
+;-webkit-text-size-adjust: 100%;color: #007C89;font-weight: normal;text-de=
+coration: underline;">sigstore-python</a>=2C a client implementation that=
+ we=E2=80=99ve been developing for nearly a year!&nbsp;</p>
+=09</li>
+=09<li aria-level=3D"1" dir=3D"ltr" style=3D"mso-line-height-rule: exactly=
+;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;">
+=09<p dir=3D"ltr" role=3D"presentation" style=3D"margin: 10px 0;padding: 0=
+;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-siz=
+e-adjust: 100%;color: #757575;font-family: Helvetica;font-size: 16px;line-=
+height: 150%;text-align: left;">The Microsoft Windows team we highlighted=
+ last month has released its first tool. <a href=3D"https://trailofbits.us=
+4.list-manage.com/track/click?u=3D3c3cd5fe83443b48332fb203f&id=3D5f356f269=
+9&e=3D5e7dc615ff" style=3D"mso-line-height-rule: exactly;-ms-text-size-ad=
+just: 100%;-webkit-text-size-adjust: 100%;color: #007C89;font-weight: norm=
+al;text-decoration: underline;">RPC Investigator</a> allows researchers to=
+ explore RPC clients and servers on Windows.&nbsp;We feel this will make i=
+t easier for security practitioners to explore and understand this prolifi=
+c communication technology.&nbsp;</p>
+=09</li>
+=09<li aria-level=3D"1" dir=3D"ltr" style=3D"mso-line-height-rule: exactly=
+;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;">
+=09<p dir=3D"ltr" role=3D"presentation" style=3D"margin: 10px 0;padding: 0=
+;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-siz=
+e-adjust: 100%;color: #757575;font-family: Helvetica;font-size: 16px;line-=
+height: 150%;text-align: left;">Our CEO Dan Guido was on <a href=3D"https:=
+//trailofbits.us4.list-manage.com/track/click?u=3D3c3cd5fe83443b48332fb203=
+f&id=3D03bba2937a&e=3D5e7dc615ff" style=3D"mso-line-height-rule: exactly;=
+-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;color: #007C89;f=
+ont-weight: normal;text-decoration: underline;">the Risky Business podcast=
+</a>=2C talking about vulnerability disclosure and our work around disclos=
+ing exploits using zero-knowledge proofs.</p>
+=09</li>
+=09<li aria-level=3D"1" dir=3D"ltr" style=3D"mso-line-height-rule: exactly=
+;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;">
+=09<p dir=3D"ltr" role=3D"presentation" style=3D"margin: 10px 0;padding: 0=
+;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-siz=
+e-adjust: 100%;color: #757575;font-family: Helvetica;font-size: 16px;line-=
+height: 150%;text-align: left;">Laura Bauman detailed her work on <a href=
+=3D"https://trailofbits.us4.list-manage.com/track/click?u=3D3c3cd5fe83443b=
+48332fb203f&id=3D307d28f555&e=3D5e7dc615ff" style=3D"mso-line-height-rule=
+: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;color:=
+ #007C89;font-weight: normal;text-decoration: underline;">prototyping an e=
+BPF harness</a> that improves the testability of the eBPF verifier. Using=
+ eBPF is a CI / CD nightmare=2C so she developed a harness to execute the=
+ eBPF verifier outside of the running kernel.</p>
+=09</li>
+=09<li aria-level=3D"1" dir=3D"ltr" style=3D"mso-line-height-rule: exactly=
+;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;">
+=09<p dir=3D"ltr" role=3D"presentation" style=3D"margin: 10px 0;padding: 0=
+;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-siz=
+e-adjust: 100%;color: #757575;font-family: Helvetica;font-size: 16px;line-=
+height: 150%;text-align: left;">Max Ammann publicly disclosed <a href=3D"h=
+ttps://trailofbits.us4.list-manage.com/track/click?u=3D3c3cd5fe83443b48332=
+fb203f&id=3D47d21b84a0&e=3D5e7dc615ff" style=3D"mso-line-height-rule: exa=
+ctly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;color: #007=
+C89;font-weight: normal;text-decoration: underline;">four vulnerabilities=
+ that affect wolfSSL</a> that were found during work to develop a novel pr=
+otocol fuzzer=2C <a href=3D"https://trailofbits.us4.list-manage.com/track/=
+click?u=3D3c3cd5fe83443b48332fb203f&id=3D8db743be56&e=3D5e7dc615ff" style=
+=3D"mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-=
+size-adjust: 100%;color: #007C89;font-weight: normal;text-decoration: unde=
+rline;">tlspuffin</a>.</p>
+=09</li>
+=09<li aria-level=3D"1" dir=3D"ltr" style=3D"mso-line-height-rule: exactly=
+;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;">
+=09<p dir=3D"ltr" role=3D"presentation" style=3D"margin: 10px 0;padding: 0=
+;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-siz=
+e-adjust: 100%;color: #757575;font-family: Helvetica;font-size: 16px;line-=
+height: 150%;text-align: left;"><a href=3D"https://trailofbits.us4.list-ma=
+nage.com/track/click?u=3D3c3cd5fe83443b48332fb203f&id=3D6a9541499d&e=3D5e7dc615ff" style=3D"mso-line-height-rule: exactly;-ms-text-size-adjust: 100=
+%;-webkit-text-size-adjust: 100%;color: #007C89;font-weight: normal;text-d=
+ecoration: underline;">Maciej Domanski writes</a> how a joke amongst the t=
+eam sparked an idea to fuzz cURL=E2=80=99s command-line interface. It actu=
+ally uncovered several memory corruption bugs!</p>
+=09</li>
+</ul>
+
+                        </td>
+                    </tr>
+                </tbody></table>
+=09=09=09=09<!--[if mso]>
+=09=09=09=09</td>
+=09=09=09=09<![endif]-->
+
+=09=09=09=09<!--[if mso]>
+=09=09=09=09</tr>
+=09=09=09=09</table>
+=09=09=09=09<![endif]-->
+            </td>
+        </tr>
+    </tbody>
+</table><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"1=
+00%" class=3D"mcnTextBlock" style=3D"min-width: 100%;border-collapse: coll=
+apse;mso-table-lspace: 0pt;mso-table-rspace: 0pt;-ms-text-size-adjust: 100=
+%;-webkit-text-size-adjust: 100%;">
+    <tbody class=3D"mcnTextBlockOuter">
+        <tr>
+            <td valign=3D"top" class=3D"mcnTextBlockInner" style=3D"paddin=
+g-top: 9px;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webki=
+t-text-size-adjust: 100%;">
+              =09<!--[if mso]>
+=09=09=09=09<table align=3D"left" border=3D"0" cellspacing=3D"0" cellpaddi=
+ng=3D"0" width=3D"100%" style=3D"width:100%;">
+=09=09=09=09<tr>
+=09=09=09=09<![endif]-->
+=09=09=09
+=09=09=09=09<!--[if mso]>
+=09=09=09=09<td valign=3D"top" width=3D"600" style=3D"width:600px;">
+=09=09=09=09<![endif]-->
+                <table align=3D"left" border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" style=3D"max-width: 100%;min-width: 100%;border-collapse: col=
+lapse;mso-table-lspace: 0pt;mso-table-rspace: 0pt;-ms-text-size-adjust: 10=
+0%;-webkit-text-size-adjust: 100%;" width=3D"100%" class=3D"mcnTextContent=
+Container">
+                    <tbody><tr>
+
+                        <td valign=3D"top" class=3D"mcnTextContent" style=
+=3D"padding: 0px 18px 9px;color: #576675;mso-line-height-rule: exactly;-ms=
+-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;word-break: break-w=
+ord;font-family: Helvetica;font-size: 16px;line-height: 150%;text-align: l=
+eft;">
+
+                            <p style=3D"color: #576675;margin: 10px 0;padd=
+ing: 0;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-te=
+xt-size-adjust: 100%;font-family: Helvetica;font-size: 16px;line-height: 1=
+50%;text-align: left;"><span style=3D"color:#000000"><strong><span style=
+=3D"font-size:24px">Come work with us!</span></strong></span></p>
+
+<p dir=3D"ltr" style=3D"color: #576675;margin: 10px 0;padding: 0;mso-line-=
+height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust:=
+ 100%;font-family: Helvetica;font-size: 16px;line-height: 150%;text-align:=
+ left;">We expect to keep adding remarkable talent throughout the year. He=
+re are some of the open roles we have at Trail of Bits:&nbsp;</p>
+
+<ul>
+=09<li aria-level=3D"1" dir=3D"ltr" style=3D"mso-line-height-rule: exactly=
+;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;">
+=09<p dir=3D"ltr" role=3D"presentation" style=3D"color: #576675;margin: 10=
+px 0;padding: 0;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-=
+webkit-text-size-adjust: 100%;font-family: Helvetica;font-size: 16px;line-=
+height: 150%;text-align: left;"><a href=3D"https://trailofbits.us4.list-ma=
+nage.com/track/click?u=3D3c3cd5fe83443b48332fb203f&id=3D90ff1424da&e=3D5e7dc615ff" target=3D"_blank" style=3D"mso-line-height-rule: exactly;-ms-tex=
+t-size-adjust: 100%;-webkit-text-size-adjust: 100%;color: #007C89;font-wei=
+ght: normal;text-decoration: underline;">Research Operations Director</a>:=
+ This is a project-focused role whose mission is to ensure that all initia=
+tives are broken into timelines=2C milestones=2C and deliverables.</p>
+=09</li>
+=09<li aria-level=3D"1" dir=3D"ltr" style=3D"mso-line-height-rule: exactly=
+;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;">
+=09<p dir=3D"ltr" role=3D"presentation" style=3D"color: #576675;margin: 10=
+px 0;padding: 0;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-=
+webkit-text-size-adjust: 100%;font-family: Helvetica;font-size: 16px;line-=
+height: 150%;text-align: left;"><a href=3D"https://trailofbits.us4.list-ma=
+nage.com/track/click?u=3D3c3cd5fe83443b48332fb203f&id=3D97570b9d12&e=3D5e7dc615ff" style=3D"mso-line-height-rule: exactly;-ms-text-size-adjust: 100=
+%;-webkit-text-size-adjust: 100%;color: #007C89;font-weight: normal;text-d=
+ecoration: underline;">Security Consultant=2C Application Security</a>: Th=
+is role is part of a small team that reviews code=2C performs architecture=
+ reviews=2C and provides security analysis for low-level=2C high-assurance=
+ software in the finance=2C technology=2C defense=2C and blockchain indust=
+ries.&nbsp;</p>
+=09</li>
+</ul>
+
+<p style=3D"color: #576675;margin: 10px 0;padding: 0;mso-line-height-rule:=
+ exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;font-fa=
+mily: Helvetica;font-size: 16px;line-height: 150%;text-align: left;">Apply=
+ for these positions or search through our full catalog of openings on <a=
+ href=3D"https://trailofbits.us4.list-manage.com/track/click?u=3D3c3cd5fe8=
+3443b48332fb203f&id=3Dc7110d286f&e=3D5e7dc615ff" style=3D"mso-line-height=
+-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;c=
+olor: #007C89;font-weight: normal;text-decoration: underline;">our career=
+ page</a>.</p>
+
+                        </td>
+                    </tr>
+                </tbody></table>
+=09=09=09=09<!--[if mso]>
+=09=09=09=09</td>
+=09=09=09=09<![endif]-->
+
+=09=09=09=09<!--[if mso]>
+=09=09=09=09</tr>
+=09=09=09=09</table>
+=09=09=09=09<![endif]-->
+            </td>
+        </tr>
+    </tbody>
+</table><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"1=
+00%" class=3D"mcnTextBlock" style=3D"min-width: 100%;border-collapse: coll=
+apse;mso-table-lspace: 0pt;mso-table-rspace: 0pt;-ms-text-size-adjust: 100=
+%;-webkit-text-size-adjust: 100%;">
+    <tbody class=3D"mcnTextBlockOuter">
+        <tr>
+            <td valign=3D"top" class=3D"mcnTextBlockInner" style=3D"paddin=
+g-top: 9px;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webki=
+t-text-size-adjust: 100%;">
+              =09<!--[if mso]>
+=09=09=09=09<table align=3D"left" border=3D"0" cellspacing=3D"0" cellpaddi=
+ng=3D"0" width=3D"100%" style=3D"width:100%;">
+=09=09=09=09<tr>
+=09=09=09=09<![endif]-->
+=09=09=09
+=09=09=09=09<!--[if mso]>
+=09=09=09=09<td valign=3D"top" width=3D"600" style=3D"width:600px;">
+=09=09=09=09<![endif]-->
+                <table align=3D"left" border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" style=3D"max-width: 100%;min-width: 100%;border-collapse: col=
+lapse;mso-table-lspace: 0pt;mso-table-rspace: 0pt;-ms-text-size-adjust: 10=
+0%;-webkit-text-size-adjust: 100%;" width=3D"100%" class=3D"mcnTextContent=
+Container">
+                    <tbody><tr>
+
+                        <td valign=3D"top" class=3D"mcnTextContent" style=
+=3D"padding: 0px 18px 9px;color: #576675;mso-line-height-rule: exactly;-ms=
+-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;word-break: break-w=
+ord;font-family: Helvetica;font-size: 16px;line-height: 150%;text-align: l=
+eft;">
+
+                            <p style=3D"color: #576675;margin: 10px 0;padd=
+ing: 0;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-te=
+xt-size-adjust: 100%;font-family: Helvetica;font-size: 16px;line-height: 1=
+50%;text-align: left;"><span style=3D"color:#000000"><span style=3D"font-s=
+ize:24px"><strong>Show me the code</strong></span></span></p>
+
+<p dir=3D"ltr" style=3D"color: #576675;margin: 10px 0;padding: 0;mso-line-=
+height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust:=
+ 100%;font-family: Helvetica;font-size: 16px;line-height: 150%;text-align:=
+ left;">Here are the tools we=E2=80=99ve released since our last newslette=
+r:</p>
+
+<ul>
+=09<li aria-level=3D"1" dir=3D"ltr" style=3D"mso-line-height-rule: exactly=
+;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;">
+=09<p dir=3D"ltr" role=3D"presentation" style=3D"color: #576675;margin: 10=
+px 0;padding: 0;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-=
+webkit-text-size-adjust: 100%;font-family: Helvetica;font-size: 16px;line-=
+height: 150%;text-align: left;">A new <a href=3D"https://trailofbits.us4.l=
+ist-manage.com/track/click?u=3D3c3cd5fe83443b48332fb203f&id=3D125bf9d493&e=
+=3D5e7dc615ff" target=3D"_blank" style=3D"mso-line-height-rule: exactly;-=
+ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;color: #007C89;fo=
+nt-weight: normal;text-decoration: underline;">Slither</a> release integra=
+tes codex via two features:</p>
+
+=09<ul>
+=09=09<li aria-level=3D"2" dir=3D"ltr" style=3D"mso-line-height-rule: exac=
+tly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;">
+=09=09<p dir=3D"ltr" role=3D"presentation" style=3D"color: #576675;margin:=
+ 10px 0;padding: 0;mso-line-height-rule: exactly;-ms-text-size-adjust: 100=
+%;-webkit-text-size-adjust: 100%;font-family: Helvetica;font-size: 16px;li=
+ne-height: 150%;text-align: left;">slither-documentation=2C a tool to auto=
+-generate natspec for every function.&nbsp;</p>
+=09=09</li>
+=09=09<li aria-level=3D"2" dir=3D"ltr" style=3D"mso-line-height-rule: exac=
+tly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;">
+=09=09<p dir=3D"ltr" role=3D"presentation" style=3D"color: #576675;margin:=
+ 10px 0;padding: 0;mso-line-height-rule: exactly;-ms-text-size-adjust: 100=
+%;-webkit-text-size-adjust: 100%;font-family: Helvetica;font-size: 16px;li=
+ne-height: 150%;text-align: left;">the codex detector=2C which uses GPT3 t=
+o find vulnerabilities. This detector is not run by default and requires a=
+n explicit opt-in by using the --codex flag.</p>
+=09=09</li>
+=09</ul>
+=09</li>
+</ul>
+
+<p dir=3D"ltr" style=3D"color: #576675;margin: 10px 0;padding: 0;mso-line-=
+height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust:=
+ 100%;font-family: Helvetica;font-size: 16px;line-height: 150%;text-align:=
+ left;">This release also contains two new detectors=2C refinements to exi=
+sting detectors=2C improvements for Solidity features=2C and several other=
+ big fixes.&nbsp;</p>
+
+<ul>
+=09<li aria-level=3D"1" dir=3D"ltr" style=3D"mso-line-height-rule: exactly=
+;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;">
+=09<p dir=3D"ltr" role=3D"presentation" style=3D"color: #576675;margin: 10=
+px 0;padding: 0;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-=
+webkit-text-size-adjust: 100%;font-family: Helvetica;font-size: 16px;line-=
+height: 150%;text-align: left;"><a href=3D"https://trailofbits.us4.list-ma=
+nage.com/track/click?u=3D3c3cd5fe83443b48332fb203f&id=3Dc53f158f50&e=3D5e7dc615ff" target=3D"_blank" style=3D"mso-line-height-rule: exactly;-ms-tex=
+t-size-adjust: 100%;-webkit-text-size-adjust: 100%;color: #007C89;font-wei=
+ght: normal;text-decoration: underline;">Echidna 2.0.5</a> is out - you ca=
+n now use the prank cheat code that we recently <a href=3D"https://trailof=
+bits.us4.list-manage.com/track/click?u=3D3c3cd5fe83443b48332fb203f&id=3D1e=
+5311828b&e=3D5e7dc615ff" style=3D"mso-line-height-rule: exactly;-ms-text-=
+size-adjust: 100%;-webkit-text-size-adjust: 100%;color: #007C89;font-weigh=
+t: normal;text-decoration: underline;">added to hevm</a>. It lets you over=
+ride the msg.sender value for the next external call.</p>
+=09</li>
+=09<li aria-level=3D"1" dir=3D"ltr" style=3D"mso-line-height-rule: exactly=
+;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;">
+=09<p dir=3D"ltr" role=3D"presentation" style=3D"color: #576675;margin: 10=
+px 0;padding: 0;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-=
+webkit-text-size-adjust: 100%;font-family: Helvetica;font-size: 16px;line-=
+height: 150%;text-align: left;">Two updates to <a href=3D"https://trailofb=
+its.us4.list-manage.com/track/click?u=3D3c3cd5fe83443b48332fb203f&id=3Da9d=
+dc06c09&e=3D5e7dc615ff" style=3D"mso-line-height-rule: exactly;-ms-text-s=
+ize-adjust: 100%;-webkit-text-size-adjust: 100%;color: #007C89;font-weight=
+: normal;text-decoration: underline;">Dylint</a>=2C our Rust linting tool.=
+ These updates contain bug fixes.&nbsp;</p>
+=09</li>
+=09<li aria-level=3D"1" dir=3D"ltr" style=3D"mso-line-height-rule: exactly=
+;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;">
+=09<p dir=3D"ltr" role=3D"presentation" style=3D"color: #576675;margin: 10=
+px 0;padding: 0;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-=
+webkit-text-size-adjust: 100%;font-family: Helvetica;font-size: 16px;line-=
+height: 150%;text-align: left;">The aforementioned <a href=3D"https://trai=
+lofbits.us4.list-manage.com/track/click?u=3D3c3cd5fe83443b48332fb203f&id=
+=3D85f48bac82&e=3D5e7dc615ff" style=3D"mso-line-height-rule: exactly;-ms-=
+text-size-adjust: 100%;-webkit-text-size-adjust: 100%;color: #007C89;font-=
+weight: normal;text-decoration: underline;">RPC Investigator</a>.</p>
+=09</li>
+</ul>
+
+<p style=3D"color: #576675;margin: 10px 0;padding: 0;mso-line-height-rule:=
+ exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;font-fa=
+mily: Helvetica;font-size: 16px;line-height: 150%;text-align: left;">Don=
+=E2=80=99t forget: we are always pushing updates to tools we=E2=80=99ve al=
+ready released! Be sure to check out our entire library on <a href=3D"http=
+s://trailofbits.us4.list-manage.com/track/click?u=3D3c3cd5fe83443b48332fb2=
+03f&id=3Db4910bd554&e=3D5e7dc615ff" style=3D"mso-line-height-rule: exactl=
+y;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;color: #007C89=
+;font-weight: normal;text-decoration: underline;">GitHub</a>.</p>
+
+                        </td>
+                    </tr>
+                </tbody></table>
+=09=09=09=09<!--[if mso]>
+=09=09=09=09</td>
+=09=09=09=09<![endif]-->
+
+=09=09=09=09<!--[if mso]>
+=09=09=09=09</tr>
+=09=09=09=09</table>
+=09=09=09=09<![endif]-->
+            </td>
+        </tr>
+    </tbody>
+</table><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"1=
+00%" class=3D"mcnTextBlock" style=3D"min-width: 100%;border-collapse: coll=
+apse;mso-table-lspace: 0pt;mso-table-rspace: 0pt;-ms-text-size-adjust: 100=
+%;-webkit-text-size-adjust: 100%;">
+    <tbody class=3D"mcnTextBlockOuter">
+        <tr>
+            <td valign=3D"top" class=3D"mcnTextBlockInner" style=3D"paddin=
+g-top: 9px;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webki=
+t-text-size-adjust: 100%;">
+              =09<!--[if mso]>
+=09=09=09=09<table align=3D"left" border=3D"0" cellspacing=3D"0" cellpaddi=
+ng=3D"0" width=3D"100%" style=3D"width:100%;">
+=09=09=09=09<tr>
+=09=09=09=09<![endif]-->
+=09=09=09
+=09=09=09=09<!--[if mso]>
+=09=09=09=09<td valign=3D"top" width=3D"600" style=3D"width:600px;">
+=09=09=09=09<![endif]-->
+                <table align=3D"left" border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" style=3D"max-width: 100%;min-width: 100%;border-collapse: col=
+lapse;mso-table-lspace: 0pt;mso-table-rspace: 0pt;-ms-text-size-adjust: 10=
+0%;-webkit-text-size-adjust: 100%;" width=3D"100%" class=3D"mcnTextContent=
+Container">
+                    <tbody><tr>
+
+                        <td valign=3D"top" class=3D"mcnTextContent" style=
+=3D"padding: 0px 18px 9px;color: #576675;mso-line-height-rule: exactly;-ms=
+-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;word-break: break-w=
+ord;font-family: Helvetica;font-size: 16px;line-height: 150%;text-align: l=
+eft;">
+
+                            <span style=3D"color:#000000"><span style=3D"f=
+ont-size:24px"><strong>Where we=E2=80=99ve been</strong></span></span><br>
+<br>
+Our Dominik Czarnota gave a talk at the FOSDEM conference in Brussels abou=
+t <a href=3D"https://trailofbits.us4.list-manage.com/track/click?u=3D3c3cd=
+5fe83443b48332fb203f&id=3Da38f06cea6&e=3D5e7dc615ff" style=3D"mso-line-he=
+ight-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 10=
+0%;color: #007C89;font-weight: normal;text-decoration: underline;">Pwndbg<=
+/a>=2C a GDB plugin for reverse engineering and binary exploitation. You c=
+an learn more about the tool on its GitHub <a href=3D"https://trailofbits.=
+us4.list-manage.com/track/click?u=3D3c3cd5fe83443b48332fb203f&id=3Da80bc45=
+4b0&e=3D5e7dc615ff" style=3D"mso-line-height-rule: exactly;-ms-text-size-=
+adjust: 100%;-webkit-text-size-adjust: 100%;color: #007C89;font-weight: no=
+rmal;text-decoration: underline;">repository</a>.<strong> </strong><span s=
+tyle=3D"color:#000000"><span style=3D"font-size:24px"><strong> </strong></=
+span></span>
+                        </td>
+                    </tr>
+                </tbody></table>
+=09=09=09=09<!--[if mso]>
+=09=09=09=09</td>
+=09=09=09=09<![endif]-->
+
+=09=09=09=09<!--[if mso]>
+=09=09=09=09</tr>
+=09=09=09=09</table>
+=09=09=09=09<![endif]-->
+            </td>
+        </tr>
+    </tbody>
+</table><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"1=
+00%" class=3D"mcnTextBlock" style=3D"min-width: 100%;border-collapse: coll=
+apse;mso-table-lspace: 0pt;mso-table-rspace: 0pt;-ms-text-size-adjust: 100=
+%;-webkit-text-size-adjust: 100%;">
+    <tbody class=3D"mcnTextBlockOuter">
+        <tr>
+            <td valign=3D"top" class=3D"mcnTextBlockInner" style=3D"paddin=
+g-top: 9px;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webki=
+t-text-size-adjust: 100%;">
+              =09<!--[if mso]>
+=09=09=09=09<table align=3D"left" border=3D"0" cellspacing=3D"0" cellpaddi=
+ng=3D"0" width=3D"100%" style=3D"width:100%;">
+=09=09=09=09<tr>
+=09=09=09=09<![endif]-->
+=09=09=09
+=09=09=09=09<!--[if mso]>
+=09=09=09=09<td valign=3D"top" width=3D"600" style=3D"width:600px;">
+=09=09=09=09<![endif]-->
+                <table align=3D"left" border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" style=3D"max-width: 100%;min-width: 100%;border-collapse: col=
+lapse;mso-table-lspace: 0pt;mso-table-rspace: 0pt;-ms-text-size-adjust: 10=
+0%;-webkit-text-size-adjust: 100%;" width=3D"100%" class=3D"mcnTextContent=
+Container">
+                    <tbody><tr>
+
+                        <td valign=3D"top" class=3D"mcnTextContent" style=
+=3D"padding: 0px 18px 9px;color: #576675;mso-line-height-rule: exactly;-ms=
+-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;word-break: break-w=
+ord;font-family: Helvetica;font-size: 16px;line-height: 150%;text-align: l=
+eft;">
+
+                            <p dir=3D"ltr" style=3D"color: #576675;margin:=
+ 10px 0;padding: 0;mso-line-height-rule: exactly;-ms-text-size-adjust: 100=
+%;-webkit-text-size-adjust: 100%;font-family: Helvetica;font-size: 16px;li=
+ne-height: 150%;text-align: left;"><span style=3D"font-size:24px"><span st=
+yle=3D"color:#000000"><strong>Where we're going</strong></span></span><br>
+<br>
+Our first in-person <a href=3D"https://trailofbits.us4.list-manage.com/tra=
+ck/click?u=3D3c3cd5fe83443b48332fb203f&id=3D8bfde0c43c&e=3D5e7dc615ff" ta=
+rget=3D"_blank" style=3D"mso-line-height-rule: exactly;-ms-text-size-adjus=
+t: 100%;-webkit-text-size-adjust: 100%;color: #007C89;font-weight: normal;=
+text-decoration: underline;">Empire Hacking</a> technical event of the yea=
+r&nbsp;is going to be held on Wednesday=2C February 15. We are going to ha=
+ve three talks from Trail of Bits engineers:</p>
+
+<ul>
+=09<li aria-level=3D"1" dir=3D"ltr" style=3D"mso-line-height-rule: exactly=
+;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;">
+=09<p dir=3D"ltr" role=3D"presentation" style=3D"color: #576675;margin: 10=
+px 0;padding: 0;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-=
+webkit-text-size-adjust: 100%;font-family: Helvetica;font-size: 16px;line-=
+height: 150%;text-align: left;">William Woodruff will provide an in-depth=
+ review of the Microsoft Windows codesigning ("Authenticode") ecosystem=2C=
+ discuss Trail of Bits' open-source implementation of Authenticode=2C intr=
+oduce a new set of Rust libraries and tools&nbsp; which can parse and anal=
+yze Windows' proprietary Certificate Trust Lists format.</p>
+=09</li>
+=09<li aria-level=3D"1" dir=3D"ltr" style=3D"mso-line-height-rule: exactly=
+;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;">
+=09<p dir=3D"ltr" role=3D"presentation" style=3D"color: #576675;margin: 10=
+px 0;padding: 0;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-=
+webkit-text-size-adjust: 100%;font-family: Helvetica;font-size: 16px;line-=
+height: 150%;text-align: left;">Jim Miller will discuss multi-party comput=
+ation (MPC) and threshold cryptography=2C which are protocols used for key=
+ management. He will explain their advantages as well as the risks and pot=
+ential implementation errors that could lead to catastrophic consequences.=
+</p>
+=09</li>
+=09<li aria-level=3D"1" dir=3D"ltr" style=3D"mso-line-height-rule: exactly=
+;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;">
+=09<p dir=3D"ltr" role=3D"presentation" style=3D"color: #576675;margin: 10=
+px 0;padding: 0;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-=
+webkit-text-size-adjust: 100%;font-family: Helvetica;font-size: 16px;line-=
+height: 150%;text-align: left;">Ian Smith will demo a tool&nbsp;that perfo=
+rms type inference on binaries statically. He will also include examples o=
+n how it can improve reverse engineering workflows=2C and prior ad-hoc app=
+roaches to this type of analysis.&nbsp;</p>
+=09</li>
+</ul>
+
+<p style=3D"color: #576675;margin: 10px 0;padding: 0;mso-line-height-rule:=
+ exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;font-fa=
+mily: Helvetica;font-size: 16px;line-height: 150%;text-align: left;">&nbsp=
+;&nbsp;If you would like to attend=2C <a href=3D"https://trailofbits.us4.l=
+ist-manage.com/track/click?u=3D3c3cd5fe83443b48332fb203f&id=3D49db972ae6&e=
+=3D5e7dc615ff" style=3D"mso-line-height-rule: exactly;-ms-text-size-adjus=
+t: 100%;-webkit-text-size-adjust: 100%;color: #007C89;font-weight: normal;=
+text-decoration: underline;">please join our Meetup</a>.</p>
+
+                        </td>
+                    </tr>
+                </tbody></table>
+=09=09=09=09<!--[if mso]>
+=09=09=09=09</td>
+=09=09=09=09<![endif]-->
+
+=09=09=09=09<!--[if mso]>
+=09=09=09=09</tr>
+=09=09=09=09</table>
+=09=09=09=09<![endif]-->
+            </td>
+        </tr>
+    </tbody>
+</table><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"1=
+00%" class=3D"mcnTextBlock" style=3D"min-width: 100%;border-collapse: coll=
+apse;mso-table-lspace: 0pt;mso-table-rspace: 0pt;-ms-text-size-adjust: 100=
+%;-webkit-text-size-adjust: 100%;">
+    <tbody class=3D"mcnTextBlockOuter">
+        <tr>
+            <td valign=3D"top" class=3D"mcnTextBlockInner" style=3D"paddin=
+g-top: 9px;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webki=
+t-text-size-adjust: 100%;">
+              =09<!--[if mso]>
+=09=09=09=09<table align=3D"left" border=3D"0" cellspacing=3D"0" cellpaddi=
+ng=3D"0" width=3D"100%" style=3D"width:100%;">
+=09=09=09=09<tr>
+=09=09=09=09<![endif]-->
+=09=09=09
+=09=09=09=09<!--[if mso]>
+=09=09=09=09<td valign=3D"top" width=3D"600" style=3D"width:600px;">
+=09=09=09=09<![endif]-->
+                <table align=3D"left" border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" style=3D"max-width: 100%;min-width: 100%;border-collapse: col=
+lapse;mso-table-lspace: 0pt;mso-table-rspace: 0pt;-ms-text-size-adjust: 10=
+0%;-webkit-text-size-adjust: 100%;" width=3D"100%" class=3D"mcnTextContent=
+Container">
+                    <tbody><tr>
+
+                        <td valign=3D"top" class=3D"mcnTextContent" style=
+=3D"padding: 0px 18px 9px;color: #576675;mso-line-height-rule: exactly;-ms=
+-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;word-break: break-w=
+ord;font-family: Helvetica;font-size: 16px;line-height: 150%;text-align: l=
+eft;">
+
+                            <h2 class=3D"null" style=3D"display: block;mar=
+gin: 0;padding: 0;color: #222222;font-family: Helvetica;font-size: 34px;fo=
+nt-style: normal;font-weight: bold;line-height: 150%;letter-spacing: norma=
+l;text-align: left;"><span style=3D"font-size:24px">Pet of the Month</span=
+></h2>
+
+                        </td>
+                    </tr>
+                </tbody></table>
+=09=09=09=09<!--[if mso]>
+=09=09=09=09</td>
+=09=09=09=09<![endif]-->
+
+=09=09=09=09<!--[if mso]>
+=09=09=09=09</tr>
+=09=09=09=09</table>
+=09=09=09=09<![endif]-->
+            </td>
+        </tr>
+    </tbody>
+</table><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"1=
+00%" class=3D"mcnCaptionBlock" style=3D"border-collapse: collapse;mso-tabl=
+e-lspace: 0pt;mso-table-rspace: 0pt;-ms-text-size-adjust: 100%;-webkit-tex=
+t-size-adjust: 100%;">
+    <tbody class=3D"mcnCaptionBlockOuter">
+        <tr>
+            <td class=3D"mcnCaptionBlockInner" valign=3D"top" style=3D"pad=
+ding: 9px;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit=
+-text-size-adjust: 100%;">
+
+
+<table align=3D"left" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" cla=
+ss=3D"mcnCaptionBottomContent" style=3D"border-collapse: collapse;mso-tabl=
+e-lspace: 0pt;mso-table-rspace: 0pt;-ms-text-size-adjust: 100%;-webkit-tex=
+t-size-adjust: 100%;">
+    <tbody><tr>
+        <td class=3D"mcnCaptionBottomImageContent" align=3D"center" valign=
+=3D"top" style=3D"padding: 0 9px 9px 9px;mso-line-height-rule: exactly;-ms=
+-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;">
+
+
+
+            <img alt=3D"" src=3D"https://mcusercontent.com/3c3cd5fe83443b4=
+8332fb203f/images/61055599-937d-54d7-dc51-423804e1a556.png" width=3D"564"=
+ style=3D"max-width: 1244px;border: 0;height: auto;outline: none;text-deco=
+ration: none;-ms-interpolation-mode: bicubic;vertical-align: bottom;" clas=
+s=3D"mcnImage">
+
+
+        </td>
+    </tr>
+    <tr>
+        <td class=3D"mcnTextContent" valign=3D"top" style=3D"padding: 0 9p=
+x 0 9px;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-t=
+ext-size-adjust: 100%;word-break: break-word;color: #757575;font-family: H=
+elvetica;font-size: 16px;line-height: 150%;text-align: left;" width=3D"564=
+">
+            <div>
+<div style=3D"text-align: center;">This is Sadie=2C camouflaging herself f=
+rom our sales engineer Jacob Kitchel.</div>
+</div>
+
+        </td>
+    </tr>
+</tbody></table>
+
+
+
+
+
+            </td>
+        </tr>
+    </tbody>
+</table><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"1=
+00%" class=3D"mcnTextBlock" style=3D"min-width: 100%;border-collapse: coll=
+apse;mso-table-lspace: 0pt;mso-table-rspace: 0pt;-ms-text-size-adjust: 100=
+%;-webkit-text-size-adjust: 100%;">
+    <tbody class=3D"mcnTextBlockOuter">
+        <tr>
+            <td valign=3D"top" class=3D"mcnTextBlockInner" style=3D"paddin=
+g-top: 9px;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webki=
+t-text-size-adjust: 100%;">
+              =09<!--[if mso]>
+=09=09=09=09<table align=3D"left" border=3D"0" cellspacing=3D"0" cellpaddi=
+ng=3D"0" width=3D"100%" style=3D"width:100%;">
+=09=09=09=09<tr>
+=09=09=09=09<![endif]-->
+=09=09=09
+=09=09=09=09<!--[if mso]>
+=09=09=09=09<td valign=3D"top" width=3D"600" style=3D"width:600px;">
+=09=09=09=09<![endif]-->
+                <table align=3D"left" border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" style=3D"max-width: 100%;min-width: 100%;border-collapse: col=
+lapse;mso-table-lspace: 0pt;mso-table-rspace: 0pt;-ms-text-size-adjust: 10=
+0%;-webkit-text-size-adjust: 100%;" width=3D"100%" class=3D"mcnTextContent=
+Container">
+                    <tbody><tr>
+
+                        <td valign=3D"top" class=3D"mcnTextContent" style=
+=3D"padding: 0px 18px 9px;color: #576675;mso-line-height-rule: exactly;-ms=
+-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;word-break: break-w=
+ord;font-family: Helvetica;font-size: 16px;line-height: 150%;text-align: l=
+eft;">
+
+                            <h2 class=3D"null" style=3D"display: block;mar=
+gin: 0;padding: 0;color: #222222;font-family: Helvetica;font-size: 34px;fo=
+nt-style: normal;font-weight: bold;line-height: 150%;letter-spacing: norma=
+l;text-align: left;"><span style=3D"font-size:24px">Thanks for reading!</s=
+pan></h2>
+
+                        </td>
+                    </tr>
+                </tbody></table>
+=09=09=09=09<!--[if mso]>
+=09=09=09=09</td>
+=09=09=09=09<![endif]-->
+
+=09=09=09=09<!--[if mso]>
+=09=09=09=09</tr>
+=09=09=09=09</table>
+=09=09=09=09<![endif]-->
+            </td>
+        </tr>
+    </tbody>
+</table><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"1=
+00%" class=3D"mcnDividerBlock" style=3D"min-width: 100%;border-collapse: c=
+ollapse;mso-table-lspace: 0pt;mso-table-rspace: 0pt;-ms-text-size-adjust:=
+ 100%;-webkit-text-size-adjust: 100%;table-layout: fixed !important;">
+    <tbody class=3D"mcnDividerBlockOuter">
+        <tr>
+            <td class=3D"mcnDividerBlockInner" style=3D"min-width: 100%;pa=
+dding: 18px;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webk=
+it-text-size-adjust: 100%;">
+                <table class=3D"mcnDividerContent" border=3D"0" cellpaddin=
+g=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"min-width: 100%;border-c=
+ollapse: collapse;mso-table-lspace: 0pt;mso-table-rspace: 0pt;-ms-text-siz=
+e-adjust: 100%;-webkit-text-size-adjust: 100%;">
+                    <tbody><tr>
+                        <td style=3D"mso-line-height-rule: exactly;-ms-tex=
+t-size-adjust: 100%;-webkit-text-size-adjust: 100%;">
+                            <span></span>
+                        </td>
+                    </tr>
+                </tbody></table>
+<!--
+                <td class=3D"mcnDividerBlockInner" style=3D"padding: 18px;=
+">
+                <hr class=3D"mcnDividerContent" style=3D"border-bottom-col=
+or:none; border-left-color:none; border-right-color:none; border-bottom-wi=
+dth:0; border-left-width:0; border-right-width:0; margin-top:0; margin-rig=
+ht:0; margin-bottom:0; margin-left:0;" />
+-->
+            </td>
+        </tr>
+    </tbody>
+</table><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"1=
+00%" class=3D"mcnDividerBlock" style=3D"min-width: 100%;border-collapse: c=
+ollapse;mso-table-lspace: 0pt;mso-table-rspace: 0pt;-ms-text-size-adjust:=
+ 100%;-webkit-text-size-adjust: 100%;table-layout: fixed !important;">
+    <tbody class=3D"mcnDividerBlockOuter">
+        <tr>
+            <td class=3D"mcnDividerBlockInner" style=3D"min-width: 100%;pa=
+dding: 27px 18px 0px;mso-line-height-rule: exactly;-ms-text-size-adjust: 1=
+00%;-webkit-text-size-adjust: 100%;">
+                <table class=3D"mcnDividerContent" border=3D"0" cellpaddin=
+g=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"min-width: 100%;border-c=
+ollapse: collapse;mso-table-lspace: 0pt;mso-table-rspace: 0pt;-ms-text-siz=
+e-adjust: 100%;-webkit-text-size-adjust: 100%;">
+                    <tbody><tr>
+                        <td style=3D"mso-line-height-rule: exactly;-ms-tex=
+t-size-adjust: 100%;-webkit-text-size-adjust: 100%;">
+                            <span></span>
+                        </td>
+                    </tr>
+                </tbody></table>
+<!--
+                <td class=3D"mcnDividerBlockInner" style=3D"padding: 18px;=
+">
+                <hr class=3D"mcnDividerContent" style=3D"border-bottom-col=
+or:none; border-left-color:none; border-right-color:none; border-bottom-wi=
+dth:0; border-left-width:0; border-right-width:0; margin-top:0; margin-rig=
+ht:0; margin-bottom:0; margin-left:0;" />
+-->
+            </td>
+        </tr>
+    </tbody>
+</table></td>
+                                        </tr>
+                                    </table>
+                                    <!--[if (gte mso 9)|(IE)]>
+                                    </td>
+                                    </tr>
+                                    </table>
+                                    <![endif]-->
+                                </td>
+                            </tr>
+                            <tr>
+                                <td align=3D"center" valign=3D"top" id=3D"=
+templateFooter" data-template-container=3D"" style=3D"background:#10181f n=
+one no-repeat center/cover;mso-line-height-rule: exactly;-ms-text-size-adj=
+ust: 100%;-webkit-text-size-adjust: 100%;background-color: #10181f;backgro=
+und-image: none;background-repeat: no-repeat;background-position: center;b=
+ackground-size: cover;border-top: 0;border-bottom: 0;padding-top: 45px;pad=
+ding-bottom: 63px;">
+                                    <!--[if (gte mso 9)|(IE)]>
+                                    <table align=3D"center" border=3D"0" c=
+ellspacing=3D"0" cellpadding=3D"0" width=3D"600" style=3D"width:600px;">
+                                    <tr>
+                                    <td align=3D"center" valign=3D"top" wi=
+dth=3D"600" style=3D"width:600px;">
+                                    <![endif]-->
+                                    <table align=3D"center" border=3D"0" c=
+ellpadding=3D"0" cellspacing=3D"0" width=3D"100%" class=3D"templateContain=
+er" style=3D"border-collapse: collapse;mso-table-lspace: 0pt;mso-table-rsp=
+ace: 0pt;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;max-wid=
+th: 600px !important;">
+                                        <tr>
+                                            <td valign=3D"top" class=3D"fo=
+oterContainer" style=3D"background:transparent none no-repeat center/cover=
+;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-siz=
+e-adjust: 100%;background-color: transparent;background-image: none;backgr=
+ound-repeat: no-repeat;background-position: center;background-size: cover;=
+border-top: 0;border-bottom: 0;padding-top: 0;padding-bottom: 0;"><table b=
+order=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" class=3D"mc=
+nFollowBlock" style=3D"min-width: 100%;border-collapse: collapse;mso-table=
+-lspace: 0pt;mso-table-rspace: 0pt;-ms-text-size-adjust: 100%;-webkit-text=
+-size-adjust: 100%;">
+    <tbody class=3D"mcnFollowBlockOuter">
+        <tr>
+            <td align=3D"center" valign=3D"top" style=3D"padding: 9px;mso-=
+line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adj=
+ust: 100%;" class=3D"mcnFollowBlockInner">
+                <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" wi=
+dth=3D"100%" class=3D"mcnFollowContentContainer" style=3D"min-width: 100%;=
+border-collapse: collapse;mso-table-lspace: 0pt;mso-table-rspace: 0pt;-ms-=
+text-size-adjust: 100%;-webkit-text-size-adjust: 100%;">
+    <tbody><tr>
+        <td align=3D"center" style=3D"padding-left: 9px;padding-right: 9px=
+;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-siz=
+e-adjust: 100%;">
+            <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" style=3D"min-width: 100%;border-collapse: collapse;mso-table-lsp=
+ace: 0pt;mso-table-rspace: 0pt;-ms-text-size-adjust: 100%;-webkit-text-siz=
+e-adjust: 100%;" class=3D"mcnFollowContent">
+                <tbody><tr>
+                    <td align=3D"center" valign=3D"top" style=3D"padding-t=
+op: 9px;padding-right: 9px;padding-left: 9px;mso-line-height-rule: exactly=
+;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;">
+                        <table align=3D"center" border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" style=3D"border-collapse: collapse;mso-table-lspa=
+ce: 0pt;mso-table-rspace: 0pt;-ms-text-size-adjust: 100%;-webkit-text-size=
+-adjust: 100%;">
+                            <tbody><tr>
+                                <td align=3D"center" valign=3D"top" style=
+=3D"mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-=
+size-adjust: 100%;">
+                                    <!--[if mso]>
+                                    <table align=3D"center" border=3D"0" c=
+ellspacing=3D"0" cellpadding=3D"0">
+                                    <tr>
+                                    <![endif]-->
+
+                                        <!--[if mso]>
+                                        <td align=3D"center" valign=3D"top=
+">
+                                        <![endif]-->
+
+
+                                            <table align=3D"left" border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"display: inline;border=
+-collapse: collapse;mso-table-lspace: 0pt;mso-table-rspace: 0pt;-ms-text-s=
+ize-adjust: 100%;-webkit-text-size-adjust: 100%;">
+                                                <tbody><tr>
+                                                    <td valign=3D"top" sty=
+le=3D"padding-right: 10px;padding-bottom: 9px;mso-line-height-rule: exactl=
+y;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;" class=3D"mcn=
+FollowContentItemContainer">
+                                                        <table border=3D"0=
+" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" class=3D"mcnFollowCon=
+tentItem" style=3D"border-collapse: collapse;mso-table-lspace: 0pt;mso-tab=
+le-rspace: 0pt;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;"=
+>
+                                                            <tbody><tr>
+                                                                <td align=
+=3D"left" valign=3D"middle" style=3D"padding-top: 5px;padding-right: 10px;=
+padding-bottom: 5px;padding-left: 9px;mso-line-height-rule: exactly;-ms-te=
+xt-size-adjust: 100%;-webkit-text-size-adjust: 100%;">
+                                                                    <table=
+ align=3D"left" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"=
+" style=3D"border-collapse: collapse;mso-table-lspace: 0pt;mso-table-rspac=
+e: 0pt;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;">
+                                                                        <t=
+body><tr>
+
+                                                                         =
+       <td align=3D"center" valign=3D"middle" width=3D"24" class=3D"mcnFol=
+lowIconContent" style=3D"mso-line-height-rule: exactly;-ms-text-size-adjus=
+t: 100%;-webkit-text-size-adjust: 100%;">
+                                                                         =
+           <a href=3D"https://trailofbits.us4.list-manage.com/track/click?=
+u=3D3c3cd5fe83443b48332fb203f&id=3Dbc9f9da1b0&e=3D5e7dc615ff" target=3D"_=
+blank" style=3D"mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-=
+webkit-text-size-adjust: 100%;"><img src=3D"https://cdn-images.mailchimp.c=
+om/icons/social-block-v2/outline-light-facebook-48.png" alt=3D"Facebook" s=
+tyle=3D"display: block;border: 0;height: auto;outline: none;text-decoratio=
+n: none;-ms-interpolation-mode: bicubic;" height=3D"24" width=3D"24" class=
+=3D""></a>
+                                                                         =
+       </td>
+
+
+                                                                        </=
+tr>
+                                                                    </tbod=
+y></table>
+                                                                </td>
+                                                            </tr>
+                                                        </tbody></table>
+                                                    </td>
+                                                </tr>
+                                            </tbody></table>
+
+                                        <!--[if mso]>
+                                        </td>
+                                        <![endif]-->
+
+                                        <!--[if mso]>
+                                        <td align=3D"center" valign=3D"top=
+">
+                                        <![endif]-->
+
+
+                                            <table align=3D"left" border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"display: inline;border=
+-collapse: collapse;mso-table-lspace: 0pt;mso-table-rspace: 0pt;-ms-text-s=
+ize-adjust: 100%;-webkit-text-size-adjust: 100%;">
+                                                <tbody><tr>
+                                                    <td valign=3D"top" sty=
+le=3D"padding-right: 10px;padding-bottom: 9px;mso-line-height-rule: exactl=
+y;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;" class=3D"mcn=
+FollowContentItemContainer">
+                                                        <table border=3D"0=
+" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" class=3D"mcnFollowCon=
+tentItem" style=3D"border-collapse: collapse;mso-table-lspace: 0pt;mso-tab=
+le-rspace: 0pt;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;"=
+>
+                                                            <tbody><tr>
+                                                                <td align=
+=3D"left" valign=3D"middle" style=3D"padding-top: 5px;padding-right: 10px;=
+padding-bottom: 5px;padding-left: 9px;mso-line-height-rule: exactly;-ms-te=
+xt-size-adjust: 100%;-webkit-text-size-adjust: 100%;">
+                                                                    <table=
+ align=3D"left" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"=
+" style=3D"border-collapse: collapse;mso-table-lspace: 0pt;mso-table-rspac=
+e: 0pt;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;">
+                                                                        <t=
+body><tr>
+
+                                                                         =
+       <td align=3D"center" valign=3D"middle" width=3D"24" class=3D"mcnFol=
+lowIconContent" style=3D"mso-line-height-rule: exactly;-ms-text-size-adjus=
+t: 100%;-webkit-text-size-adjust: 100%;">
+                                                                         =
+           <a href=3D"https://trailofbits.us4.list-manage.com/track/click?=
+u=3D3c3cd5fe83443b48332fb203f&id=3Dbf30c3d50e&e=3D5e7dc615ff" target=3D"_=
+blank" style=3D"mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-=
+webkit-text-size-adjust: 100%;"><img src=3D"https://cdn-images.mailchimp.c=
+om/icons/social-block-v2/outline-light-twitter-48.png" alt=3D"Twitter" sty=
+le=3D"display: block;border: 0;height: auto;outline: none;text-decoration:=
+ none;-ms-interpolation-mode: bicubic;" height=3D"24" width=3D"24" class=
+=3D""></a>
+                                                                         =
+       </td>
+
+
+                                                                        </=
+tr>
+                                                                    </tbod=
+y></table>
+                                                                </td>
+                                                            </tr>
+                                                        </tbody></table>
+                                                    </td>
+                                                </tr>
+                                            </tbody></table>
+
+                                        <!--[if mso]>
+                                        </td>
+                                        <![endif]-->
+
+                                        <!--[if mso]>
+                                        <td align=3D"center" valign=3D"top=
+">
+                                        <![endif]-->
+
+
+                                            <table align=3D"left" border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"display: inline;border=
+-collapse: collapse;mso-table-lspace: 0pt;mso-table-rspace: 0pt;-ms-text-s=
+ize-adjust: 100%;-webkit-text-size-adjust: 100%;">
+                                                <tbody><tr>
+                                                    <td valign=3D"top" sty=
+le=3D"padding-right: 10px;padding-bottom: 9px;mso-line-height-rule: exactl=
+y;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;" class=3D"mcn=
+FollowContentItemContainer">
+                                                        <table border=3D"0=
+" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" class=3D"mcnFollowCon=
+tentItem" style=3D"border-collapse: collapse;mso-table-lspace: 0pt;mso-tab=
+le-rspace: 0pt;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;"=
+>
+                                                            <tbody><tr>
+                                                                <td align=
+=3D"left" valign=3D"middle" style=3D"padding-top: 5px;padding-right: 10px;=
+padding-bottom: 5px;padding-left: 9px;mso-line-height-rule: exactly;-ms-te=
+xt-size-adjust: 100%;-webkit-text-size-adjust: 100%;">
+                                                                    <table=
+ align=3D"left" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"=
+" style=3D"border-collapse: collapse;mso-table-lspace: 0pt;mso-table-rspac=
+e: 0pt;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;">
+                                                                        <t=
+body><tr>
+
+                                                                         =
+       <td align=3D"center" valign=3D"middle" width=3D"24" class=3D"mcnFol=
+lowIconContent" style=3D"mso-line-height-rule: exactly;-ms-text-size-adjus=
+t: 100%;-webkit-text-size-adjust: 100%;">
+                                                                         =
+           <a href=3D"https://trailofbits.us4.list-manage.com/track/click?=
+u=3D3c3cd5fe83443b48332fb203f&id=3D45239e2d1c&e=3D5e7dc615ff" target=3D"_=
+blank" style=3D"mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-=
+webkit-text-size-adjust: 100%;"><img src=3D"https://cdn-images.mailchimp.c=
+om/icons/social-block-v2/outline-light-instagram-48.png" alt=3D"Link" styl=
+e=3D"display: block;border: 0;height: auto;outline: none;text-decoration:=
+ none;-ms-interpolation-mode: bicubic;" height=3D"24" width=3D"24" class=
+=3D""></a>
+                                                                         =
+       </td>
+
+
+                                                                        </=
+tr>
+                                                                    </tbod=
+y></table>
+                                                                </td>
+                                                            </tr>
+                                                        </tbody></table>
+                                                    </td>
+                                                </tr>
+                                            </tbody></table>
+
+                                        <!--[if mso]>
+                                        </td>
+                                        <![endif]-->
+
+                                        <!--[if mso]>
+                                        <td align=3D"center" valign=3D"top=
+">
+                                        <![endif]-->
+
+
+                                            <table align=3D"left" border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"display: inline;border=
+-collapse: collapse;mso-table-lspace: 0pt;mso-table-rspace: 0pt;-ms-text-s=
+ize-adjust: 100%;-webkit-text-size-adjust: 100%;">
+                                                <tbody><tr>
+                                                    <td valign=3D"top" sty=
+le=3D"padding-right: 0;padding-bottom: 9px;mso-line-height-rule: exactly;-=
+ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;" class=3D"mcnFol=
+lowContentItemContainer">
+                                                        <table border=3D"0=
+" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" class=3D"mcnFollowCon=
+tentItem" style=3D"border-collapse: collapse;mso-table-lspace: 0pt;mso-tab=
+le-rspace: 0pt;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;"=
+>
+                                                            <tbody><tr>
+                                                                <td align=
+=3D"left" valign=3D"middle" style=3D"padding-top: 5px;padding-right: 10px;=
+padding-bottom: 5px;padding-left: 9px;mso-line-height-rule: exactly;-ms-te=
+xt-size-adjust: 100%;-webkit-text-size-adjust: 100%;">
+                                                                    <table=
+ align=3D"left" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"=
+" style=3D"border-collapse: collapse;mso-table-lspace: 0pt;mso-table-rspac=
+e: 0pt;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;">
+                                                                        <t=
+body><tr>
+
+                                                                         =
+       <td align=3D"center" valign=3D"middle" width=3D"24" class=3D"mcnFol=
+lowIconContent" style=3D"mso-line-height-rule: exactly;-ms-text-size-adjus=
+t: 100%;-webkit-text-size-adjust: 100%;">
+                                                                         =
+           <a href=3D"https://trailofbits.us4.list-manage.com/track/click?=
+u=3D3c3cd5fe83443b48332fb203f&id=3D3b86959c45&e=3D5e7dc615ff" target=3D"_=
+blank" style=3D"mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-=
+webkit-text-size-adjust: 100%;"><img src=3D"https://cdn-images.mailchimp.c=
+om/icons/social-block-v2/outline-light-link-48.png" alt=3D"Website" style=
+=3D"display: block;border: 0;height: auto;outline: none;text-decoration: n=
+one;-ms-interpolation-mode: bicubic;" height=3D"24" width=3D"24" class=3D"=
+"></a>
+                                                                         =
+       </td>
+
+
+                                                                        </=
+tr>
+                                                                    </tbod=
+y></table>
+                                                                </td>
+                                                            </tr>
+                                                        </tbody></table>
+                                                    </td>
+                                                </tr>
+                                            </tbody></table>
+
+                                        <!--[if mso]>
+                                        </td>
+                                        <![endif]-->
+
+                                    <!--[if mso]>
+                                    </tr>
+                                    </table>
+                                    <![endif]-->
+                                </td>
+                            </tr>
+                        </tbody></table>
+                    </td>
+                </tr>
+            </tbody></table>
+        </td>
+    </tr>
+</tbody></table>
+
+            </td>
+        </tr>
+    </tbody>
+</table><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"1=
+00%" class=3D"mcnDividerBlock" style=3D"min-width: 100%;border-collapse: c=
+ollapse;mso-table-lspace: 0pt;mso-table-rspace: 0pt;-ms-text-size-adjust:=
+ 100%;-webkit-text-size-adjust: 100%;table-layout: fixed !important;">
+    <tbody class=3D"mcnDividerBlockOuter">
+        <tr>
+            <td class=3D"mcnDividerBlockInner" style=3D"min-width: 100%;pa=
+dding: 18px;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webk=
+it-text-size-adjust: 100%;">
+                <table class=3D"mcnDividerContent" border=3D"0" cellpaddin=
+g=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"min-width: 100%;border-t=
+op: 2px solid #505050;border-collapse: collapse;mso-table-lspace: 0pt;mso-=
+table-rspace: 0pt;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100=
+%;">
+                    <tbody><tr>
+                        <td style=3D"mso-line-height-rule: exactly;-ms-tex=
+t-size-adjust: 100%;-webkit-text-size-adjust: 100%;">
+                            <span></span>
+                        </td>
+                    </tr>
+                </tbody></table>
+<!--
+                <td class=3D"mcnDividerBlockInner" style=3D"padding: 18px;=
+">
+                <hr class=3D"mcnDividerContent" style=3D"border-bottom-col=
+or:none; border-left-color:none; border-right-color:none; border-bottom-wi=
+dth:0; border-left-width:0; border-right-width:0; margin-top:0; margin-rig=
+ht:0; margin-bottom:0; margin-left:0;" />
+-->
+            </td>
+        </tr>
+    </tbody>
+</table><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"1=
+00%" class=3D"mcnTextBlock" style=3D"min-width: 100%;border-collapse: coll=
+apse;mso-table-lspace: 0pt;mso-table-rspace: 0pt;-ms-text-size-adjust: 100=
+%;-webkit-text-size-adjust: 100%;">
+    <tbody class=3D"mcnTextBlockOuter">
+        <tr>
+            <td valign=3D"top" class=3D"mcnTextBlockInner" style=3D"paddin=
+g-top: 9px;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webki=
+t-text-size-adjust: 100%;">
+              =09<!--[if mso]>
+=09=09=09=09<table align=3D"left" border=3D"0" cellspacing=3D"0" cellpaddi=
+ng=3D"0" width=3D"100%" style=3D"width:100%;">
+=09=09=09=09<tr>
+=09=09=09=09<![endif]-->
+=09=09=09
+=09=09=09=09<!--[if mso]>
+=09=09=09=09<td valign=3D"top" width=3D"600" style=3D"width:600px;">
+=09=09=09=09<![endif]-->
+                <table align=3D"left" border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" style=3D"max-width: 100%;min-width: 100%;border-collapse: col=
+lapse;mso-table-lspace: 0pt;mso-table-rspace: 0pt;-ms-text-size-adjust: 10=
+0%;-webkit-text-size-adjust: 100%;" width=3D"100%" class=3D"mcnTextContent=
+Container">
+                    <tbody><tr>
+
+                        <td valign=3D"top" class=3D"mcnTextContent" style=
+=3D"padding-top: 0;padding-right: 18px;padding-bottom: 9px;padding-left: 1=
+8px;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-=
+size-adjust: 100%;word-break: break-word;color: #FFFFFF;font-family: Helve=
+tica;font-size: 12px;line-height: 150%;text-align: center;">
+
+                            <em>Copyright =C2=A9 2023 Trail of Bits=2C All=
+ rights reserved.</em><br>
+<br>
+<strong>Our mailing address is:</strong><br>
+85 Broad Street=2C Floor 17=2C New York=2C NY 10004<br>
+<br>
+Want to change how you receive these emails?<br>
+You can <a href=3D"https://trailofbits.us4.list-manage.com/profile?u=3D3c3=
+cd5fe83443b48332fb203f&id=3Dec54fc0dbd&e=3D5e7dc615ff&c=3D20cdd99af2" style=
+=3D"mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-=
+size-adjust: 100%;color: #FFFFFF;font-weight: normal;text-decoration: unde=
+rline;">update your preferences</a> or <a href=3D"https://trailofbits.us4.=
+list-manage.com/unsubscribe?u=3D3c3cd5fe83443b48332fb203f&id=3Dec54fc0dbd&=
+e=3D5e7dc615ff&c=3D20cdd99af2" style=3D"mso-line-height-rule: exactly;-ms-te=
+xt-size-adjust: 100%;-webkit-text-size-adjust: 100%;color: #FFFFFF;font-we=
+ight: normal;text-decoration: underline;">unsubscribe from this list</a>.
+                        </td>
+                    </tr>
+                </tbody></table>
+=09=09=09=09<!--[if mso]>
+=09=09=09=09</td>
+=09=09=09=09<![endif]-->
+
+=09=09=09=09<!--[if mso]>
+=09=09=09=09</tr>
+=09=09=09=09</table>
+=09=09=09=09<![endif]-->
+            </td>
+        </tr>
+    </tbody>
+</table></td>
+                                        </tr>
+                                    </table>
+                                    <!--[if (gte mso 9)|(IE)]>
+                                    </td>
+                                    </tr>
+                                    </table>
+                                    <![endif]-->
+                                </td>
+                            </tr>
+                        </table>
+                        <!-- // END TEMPLATE -->
+                    </td>
+                </tr>
+            </table>
+        </center>
+    <img src=3D"https://trailofbits.us4.list-manage.com/track/open.php?u=
+=3D3c3cd5fe83443b48332fb203f&id=3D20cdd99af2&e=3D5e7dc615ff" height=3D"1"=
+ width=3D"1" alt=3D""></body>
+</html>
+--_----------=_MCPart_872061035--

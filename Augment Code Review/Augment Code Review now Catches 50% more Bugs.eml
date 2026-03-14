@@ -1,0 +1,579 @@
+Delivered-To: svenmeyerdev@gmail.com
+Received: by 2002:a05:7300:1352:b0:2be:531:5c81 with SMTP id f18csp4058631dyg;
+        Fri, 6 Mar 2026 13:19:52 -0800 (PST)
+X-Received: by 2002:a05:6214:d68:b0:89a:171e:2f3c with SMTP id 6a1803df08f44-89a30aa3d09mr53451816d6.31.1772831992099;
+        Fri, 06 Mar 2026 13:19:52 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1772831992; cv=none;
+        d=google.com; s=arc-20240605;
+        b=NnBvo0Fp5SSslNuJZJlqN3dAKLn0P+LALXn7l6rDiHeEqUX3glWF3bK4UFl0csH5Z9
+         ZQwL9lHGov0OQFAsDtj7va7aPCxmwE3XA7UmPYpp2qVyqUsRMRsvcoBZf6L4us7+v9ML
+         /E/+0qgxj5yhfEIHroIlJQrqpA1fJrFmr2UIAmjtJqrplTxjs1oOZVQCpkI8Pjwgy4NS
+         WRbIaA9Pc40EJkP09CMc+BVhRwsaXJOBaerbPiBghp/kb+MyHRdOsAo/JQfHikVA3Mfb
+         WrzQGmhDWIu5cnhBiXsuU7afA1iqMO3MJ79/ye0SdkU4XLhIaoYSLIqnCStWPdpOPAy6
+         iYQA==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=message-id:list-unsubscribe-post:list-unsubscribe:to:from:subject
+         :mime-version:date:dkim-signature:dkim-signature;
+        bh=lgmFXlF1Ohq8iudMP+kvNO7/4tasw+odC3nqUxky6uw=;
+        fh=JH8foGONWFqbfFOQwSGvcxHnjMaXljvUvFnZKmTCqqA=;
+        b=CpJMuMOK2fN8u0brTjtL6dj1POCn97dFDjRGe3hrT1tP+Zc1eM+rz4n7I26V6JxAhf
+         lvvg0XqwI36NW5zuDN2De3r5Z8nb7E5va+ARE8FFrtvgVZYf5QCxFmz/7XAT5Yxc4sJ9
+         f4d0/X/zm3wrdfSlvZd62bIMc7xF0sPbOSjOxLj2iODm1SnHGmUByIgBoKzFN4CjNqkz
+         CRq3L3W4+iO1oM3+mIRfXyjqU0SPlDbPw96ESA2Ib4b/klYXBRa4GzviwrxNl0EfSDXM
+         odRcN/ps02Y3zWwUclwPTYSqnTpiB6ix+NtB/uQFiiPOOpkjkBZlgZG3ciqSvzss4E7z
+         ZTRA==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@cio117339.augmentcode.com header.s=mx header.b="s/3zaozr";
+       dkim=pass header.i=@mailgun.org header.s=mg header.b="WnxT/FZW";
+       spf=pass (google.com: domain of postmaster@cio117339.augmentcode.com designates 159.112.241.98 as permitted sender) smtp.mailfrom=postmaster@cio117339.augmentcode.com;
+       dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=augmentcode.com
+Return-Path: <postmaster@cio117339.augmentcode.com>
+Received: from v598.v5c4dda55.use4.send.mailgun.net (v598.v5c4dda55.use4.send.mailgun.net. [159.112.241.98])
+        by mx.google.com with UTF8SMTPS id 6a1803df08f44-89a31459eb6si28791616d6.146.2026.03.06.13.19.51
+        for <svenmeyerdev@gmail.com>
+        (version=TLS1_2 cipher=ECDHE-ECDSA-AES128-GCM-SHA256 bits=128/128);
+        Fri, 06 Mar 2026 13:19:52 -0800 (PST)
+Received-SPF: pass (google.com: domain of postmaster@cio117339.augmentcode.com designates 159.112.241.98 as permitted sender) client-ip=159.112.241.98;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@cio117339.augmentcode.com header.s=mx header.b="s/3zaozr";
+       dkim=pass header.i=@mailgun.org header.s=mg header.b="WnxT/FZW";
+       spf=pass (google.com: domain of postmaster@cio117339.augmentcode.com designates 159.112.241.98 as permitted sender) smtp.mailfrom=postmaster@cio117339.augmentcode.com;
+       dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=augmentcode.com
+DKIM-Signature: a=rsa-sha256; v=1; c=relaxed/relaxed; d=cio117339.augmentcode.com; q=dns/txt; s=mx; t=1772831991; x=1772839191;
+ h=Message-Id: List-Unsubscribe-Post: List-Unsubscribe: To: To: From: From: Subject: Subject: Content-Type: Mime-Version: Date: X-Feedback-Id: Sender;
+ bh=lgmFXlF1Ohq8iudMP+kvNO7/4tasw+odC3nqUxky6uw=;
+ b=s/3zaozrUrQmJItqHxzUJMzEUfapnMEd4/GxYJb2WTSRUra5zLFjch5EhL5en0r/IB0716JBFloE/fyt6AWJAVNtdJY84rPcRpxD68qOUanu6ByqKoGUFoSBUSYi7O6pC2uBTZTRN0541AInyS7MCqtIzq2wCb/qZEDxozySgIA=
+DKIM-Signature: a=rsa-sha256; v=1; c=relaxed/relaxed; d=mailgun.org; q=dns/txt; s=mg; t=1772831991; x=1772839191;
+ h=Message-Id: List-Unsubscribe-Post: List-Unsubscribe: To: To: From: From: Subject: Subject: Content-Type: Mime-Version: Date: X-Feedback-Id: Sender;
+ bh=lgmFXlF1Ohq8iudMP+kvNO7/4tasw+odC3nqUxky6uw=;
+ b=WnxT/FZW9YNFxzvXmXVprD0G3tfyea9wObcyLa2nrYjLIlRBKaB/hf3dKlR/oDiODAZdGjd74EOzSy4kvRresvA8pFtYScOQshUmDJnmumABGpnptMK0UQ/BuPQngPq3zPVFNoF4cIiM9/U9PUpySJJsVvUXvwoCilngD7QJ6s4=
+X-Mailgun-Sid: WyI3MGFjZCIsInN2ZW5tZXllcmRldkBnbWFpbC5jb20iLCJlODM5MzkiXQ==
+X-Feedback-Id: postmaster@cio117339.augmentcode.com::67529131458c3cd9a68c9329:mailgun
+Received: by 7abaca57d3f49a9e24437eb6f1b9c3e7343100857961753d7842bb91405759e0 with HTTP
+ id 69ab44f725ada9a6888103f8; Fri, 06 Mar 2026 21:19:51 GMT
+X-Mailgun-Sending-Ip: 159.112.241.98
+Date: Fri, 06 Mar 2026 21:19:51 +0000
+Mime-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="a087d2163f06c9b64a6b7a9c00c408b4b7be32e3398d72c7d9df963c70df"
+Subject: Augment Code Review now Catches 50% more Bugs
+From: Augment Code <auggie@augmentcode.com>
+To: svenmeyerdev@gmail.com
+X-Mailgun-Dkim: true
+X-Mailgun-Native-Send: true
+X-Mailgun-Track-Clicks: false
+X-Mailgun-Track-Opens: false
+X-Mailer: Customer.io (dgSV2goDAK7YB63YBwGcxP7D2uS2W_QMO28hTXg=;
+ +https://whatis.customeriomail.com)
+X-Report-Abuse-To: badactor@customer.io
+List-Unsubscribe: <mailto:32.MRTVGVRSM5XUIQKLG5MUENRTLFBHOR3DPBIDORBSOVJTEV27KFGU6MRYNBKFQZZ5@unsubscribe2.customer.io>,
+ <https://growth.augmentcode.com/unsubscribe/dgSV2goDAK7YB63YBwGcxP7D2uS2W_QMO28hTXg=>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+X-Mailgun-Variables: {"email_id": "dgSV2goDAK7YB63YBwGcxP7D2uS2W_QMO28hTXg="}
+Message-Id: <20260306211951.496668e4a1833453@cio117339.augmentcode.com>
+
+--a087d2163f06c9b64a6b7a9c00c408b4b7be32e3398d72c7d9df963c70df
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset="utf-8"
+
+Augment Code
+
+Augment Code ( https://www.augmentcode.com/?utm_campaign=3DCode+Review+Free=
++Trial&utm_content=3DCode+Review+Product+Update&utm_medium=3Demail_action&u=
+tm_source=3Dcustomer.io )
+
+***************************************
+Try Code Review - first 10 reviews free
+***************************************
+
+Hi there,
+
+We've seen incredible adoption of Augment Code Review since launching. Cust=
+omers love that it catches real bugs without nitpicking the small stuff. We=
+ want everyone to experience that firsthand, on us.
+
+So starting today:
+
+* New users get 10 free PR reviews per account when you try Augment Code Re=
+view for the first time
+* Existing users get 10 additional free reviews added to your account =E2=
+=80=94 no action needed
+
+Give it a try on your next PR. We can't wait to see what you ship.
+
+Enable Code Review ( https://app.augmentcode.com/settings/code-review?utm_c=
+ampaign=3DCode+Review+Free+Trial&utm_content=3DCode+Review+Product+Update&u=
+tm_medium=3Demail_action&utm_source=3Dcustomer.io )
+
+Happy coding,
+
+The Augment Team =F0=9F=92=99
+
+( https://www.augmentcode.com/?utm_campaign=3DCode+Review+Free+Trial&utm_co=
+ntent=3DCode+Review+Product+Update&utm_medium=3Demail_action&utm_source=3Dc=
+ustomer.io )
+
+You=E2=80=99re receiving this email because you are a subscriber.
+
+If you no longer wish to receive this newsletter, unsubscribe here ( https:=
+//track.customer.io/unsubscribe/dgSV2goDAK7YB63YBwGcxP7D2uS2W_QMO28hTXg=3D =
+).
+
+=C2=A92025 Augment Computing, Inc.
+
+395 Page Mill Rd, Palo Alto CA 94306, United States
+
+x ( https://x.com/augmentcode?utm_campaign=3DCode+Review+Free+Trial&utm_con=
+tent=3DCode+Review+Product+Update&utm_medium=3Demail_action&utm_source=3Dcu=
+stomer.io )
+instagram ( https://bsky.app/profile/augmentcode.com?utm_campaign=3DCode+Re=
+view+Free+Trial&utm_content=3DCode+Review+Product+Update&utm_medium=3Demail=
+_action&utm_source=3Dcustomer.io )
+linkedIn ( https://www.linkedin.com/company/augmentinc/?utm_campaign=3DCode=
++Review+Free+Trial&utm_content=3DCode+Review+Product+Update&utm_medium=3Dem=
+ail_action&utm_source=3Dcustomer.io )
+--a087d2163f06c9b64a6b7a9c00c408b4b7be32e3398d72c7d9df963c70df
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset="utf-8"
+
+<!DOCTYPE html><html lang=3D"und" dir=3D"auto" xmlns:v=3D"urn:schemas-micro=
+soft-com:vml" xmlns:o=3D"urn:schemas-microsoft-com:office:office"><head>
+      <meta charset=3D"utf-8"/>
+      <meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge"/>
+      <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scal=
+e=3D1, user-scalable=3Dyes"/>
+      <meta name=3D"format-detection" content=3D"telephone=3Dno, date=3Dno,=
+ address=3Dno, email=3Dno, url=3Dno"/>
+      <meta name=3D"x-apple-disable-message-reformatting"/>
+      <meta name=3D"color-scheme" content=3D"normal"/>
+      <meta name=3D"supported-color-schemes" content=3D"normal"/>
+      <title></title>
+      <!--[if mso]>
+        <noscript>
+          <xml>
+            <o:OfficeDocumentSettings>
+              <o:PixelsPerInch>96</o:PixelsPerInch>
+            </o:OfficeDocumentSettings>
+          </xml>
+        </noscript>
+      <![endif]-->
+      <style>
+        :root {
+          color-scheme: normal;
+          supported-color-schemes: normal;
+        }
+      </style>
+      <style>
+        .x-wrapper {
+          -webkit-font-smoothing: antialiased;
+          -moz-osx-font-smoothing: grayscale;
+        }
+        a[x-apple-data-detectors]{
+          word-break:normal;
+        }
+      </style>
+      <style>
+        body {
+          margin: 0;
+          padding:0 !important;
+        }
+        table.mso {
+          mso-cellspacing: 0;
+          padding: 0;
+          font-size: medium;
+          line-height: 120%;
+          font-family: 'Inter', sans-serif;
+        }
+        table.mso td{
+          vertical-align: top;
+        }
+        h1,h2,h3,h4,h5,h6,p,li,td{mso-hyphenate: none;}
+      </style>
+      <link href=3D"https://fonts.googleapis.com/css?family=3DInter:100,100=
+i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i" =
+as=3D"style" rel=3D"preload" media=3D"screen"/><link media=3D"screen" rel=
+=3D"stylesheet" href=3D"https://fonts.googleapis.com/css?family=3DInter%3A1=
+00%2C100i%2C200%2C200i%2C300%2C300i%2C400%2C400i%2C500%2C500i%2C600%2C600i%=
+2C700%2C700i%2C800%2C800i%2C900%2C900i"/><style>.c1x30091{max-width:100% !i=
+mportant;}.covbl52{mso-ansi-font-size:0;}.c1k5gqsx:hover{color:#ffffff !imp=
+ortant;background:#008236 !important;opacity:0.8 !important;}@media (prefer=
+s-color-scheme: dark) { .ca49raw{color:#ffffff !important;} .c12b33yt{backg=
+round:#090f10 !important;} .c1w0zajv{background:#000000 !important;} .c1x59=
+471{display:inline-block !important;vertical-align:middle;max-width:100%;wi=
+dth:200px;margin-block:0 !important;} .cpbcv7l{display:none !important;} }<=
+/style><style data-isolated=3D"thunderbird" media=3D"(prefers-color-scheme:=
+ dark)">
+=2Emoz-text-html .ca49raw{color:#ffffff !important;}
+=2Emoz-text-html .c12b33yt{background:#090f10 !important;}
+=2Emoz-text-html .c1w0zajv{background:#000000 !important;}</style></head>
+    <body class=3D"body c12b33yt" style=3D"background: #f8f7f7;">
+      <div role=3D"article" aria-roledescription=3D"email" aria-label=3D"" =
+lang=3D"und" dir=3D"auto" style=3D"font-size: max(16px, 1rem);color: #00000=
+0; background: #f8f7f7; line-height: 1.2; mso-line-height-alt: 120%; font-f=
+amily: 'Inter', sans-serif; word-break: normal; word-wrap: normal; word-spa=
+cing: normal;" class=3D"ca49raw c12b33yt x-wrapper">
+       =20
+         =20
+ =20
+  <div style=3D"background: #f8f7f7;" class=3D"c1w0zajv">
+   =20
+  <!--[if true]><table
+    role=3D"none"
+    class=3D"mso"
+    align=3D"left"
+    style=3D"width: 100%; background-color: #f8f7f7;"
+  >
+    <tr>
+      <td></td><td style=3D"width: 640px; background: #fefefe; border-width=
+: 0px 1px 1px; border-style: solid; border-color: #e5e5e5; padding: 20px 60=
+px;">
+        <![endif]--><!--[if !true]><! --><div style=3D"max-width: 640px; ma=
+rgin-left: auto; margin-right: auto;">
+        <div style=3D"background: #fefefe; border-width: 0px 1px 1px; borde=
+r-style: solid; border-color: #e5e5e5;" class=3D"c1w0zajv">
+          <!-- <![endif]--><div style=3D"padding: 20px 60px; overflow: auto=
+;">
+           =20
+     =20
+  <div style=3D"text-align: center;" class=3D"covbl52">
+  <a href=3D"https://growth.augmentcode.com/e/c/eyJlbWFpbF9pZCI6ImRnU1YyZ29=
+EQUs3WUI2M1lCd0djeFA3RDJ1UzJXX1FNTzI4aFRYZz0iLCJocmVmIjoiaHR0cHM6Ly93d3cuYX=
+VnbWVudGNvZGUuY29tLz91dG1fY2FtcGFpZ249Q29kZStSZXZpZXcrRnJlZStUcmlhbFx1MDAyN=
+nV0bV9jb250ZW50PUNvZGUrUmV2aWV3K1Byb2R1Y3QrVXBkYXRlXHUwMDI2dXRtX21lZGl1bT1l=
+bWFpbF9hY3Rpb25cdTAwMjZ1dG1fc291cmNlPWN1c3RvbWVyLmlvIiwiaW50ZXJuYWwiOiI5NWR=
+hMGEwNGVkMmVhZWQ4MDciLCJsaW5rX2lkIjoyMDZ9/36d8047439c9486976550ca982a60a224=
+5dd54f43a6ee09aefd20e66e9e39bd0" style=3D"text-decoration: none; display: i=
+nline-block;">
+     =20
+     =20
+        <picture>
+          <source srcset=3D"https://userimg-assets.customeriomail.com/image=
+s/client-env-175381/1747862300210_augment-logo_01JVTBC9RFJWJHSD29MKR040S2.p=
+ng" media=3D"(prefers-color-scheme: dark)"/><img class=3D"c1x30091 cpbcv7l"=
+ src=3D"https://userimg-assets.customeriomail.com/images/client-env-175381/=
+aug-word-dark@4x_01K9TC062HR4HB32BF3J39SQT1.png" alt=3D"Augment Code" width=
+=3D"200" style=3D"vertical-align: middle; max-width: 100%; width: 200px;"/>
+        </picture>
+        <!--[if !mso]><! -->
+          <img src=3D"https://userimg-assets.customeriomail.com/images/clie=
+nt-env-175381/1747862300210_augment-logo_01JVTBC9RFJWJHSD29MKR040S2.png" st=
+yle=3D"display:none;" alt=3D"Augment Code" class=3D"c1x59471"/><!-- <![endi=
+f]--></a></div>
+ =20
+   =20
+          </div>
+          <!--[if !true]><! --></div>
+      </div>
+        <!-- <![endif]--><!--[if true]></td>
+      <td></td></tr>
+  </table>
+  <![endif]-->
+  </div>
+ =20
+  <div style=3D"background: #f8f7f7;" class=3D"c12b33yt">
+   =20
+  <!--[if true]><table
+    role=3D"none"
+    class=3D"mso"
+    align=3D"left"
+    style=3D"width: 100%; background-color: #f8f7f7;"
+  >
+    <tr>
+      <td></td><td style=3D"width: 640px; background: #fefefe; border-width=
+: 0px 1px; border-style: solid; border-color: #e5e5e5; padding: 10px 24px 0=
+px;">
+        <![endif]--><!--[if !true]><! --><div style=3D"max-width: 640px; ma=
+rgin-left: auto; margin-right: auto;">
+        <div style=3D"background: #fefefe; border-width: 0px 1px; border-st=
+yle: solid; border-color: #e5e5e5;" class=3D"c1w0zajv">
+          <!-- <![endif]--><div style=3D"padding: 10px 24px 0px; overflow: =
+auto;">
+           =20
+     =20
+ =20
+  <h1 style=3D"color: lab(15.9 0 0.00000596046); font-size: 28px; line-heig=
+ht: 1.2; mso-line-height-alt: 120%; letter-spacing: -0.04em; font-weight: 3=
+00; margin: 10px 0px;">Try Code Review - first 10 reviews free</h1>
+ =20
+ =20
+  <p style=3D"margin: 10px 0px;">Hi there,</p>
+ =20
+ =20
+  <p style=3D"margin: 16px 0;">We've seen incredible adoption of Augment Co=
+de Review since launching. Customers love that it catches real bugs without=
+ nitpicking the small stuff. We want everyone to experience that firsthand,=
+ on us.</p>
+ =20
+ =20
+  <p style=3D"margin: 16px 0;">So starting today:</p>
+ =20
+ =20
+    <ul>
+      <li><strong>New users</strong> get 10 free PR reviews per account whe=
+n you try Augment Code Review for the first time</li> <li><strong>Existing =
+users</strong> get 10 additional free reviews added to your account =E2=80=
+=94 no action needed</li>
+    </ul>
+ =20
+ =20
+ =20
+  <p style=3D"margin: 16px 0;">Give it a try on your next PR. We can't wait=
+ to see what you ship.</p>
+  <div style=3D"margin: 10px 0px; mso-para-margin: 0;">
+    <!--[if !mso]><! -->
+    <hr style=3D"border-width: 0; border-top: 1px solid #adb2b8; margin-top=
+: 0; margin-bottom: 0;" align=3D"center"/>
+    <!-- <![endif]-->
+    <!--[if mso]>
+    <div style=3D"line-height:1;font-size:10px;">=E2=80=8A</div
+      ><table role=3D"none" style=3D"border-top: 1.5px solid #adb2b8; width=
+: 100%;"  align=3D"center"></table
+        ><div style=3D"line-height:1;font-size:10px;">=E2=80=8A</div><![end=
+if]--></div>
+  <div style=3D"text-align: center; margin: 10px 0px; font-size: 16px;">
+   =20
+      <a href=3D"https://growth.augmentcode.com/e/c/eyJlbWFpbF9pZCI6ImRnU1Y=
+yZ29EQUs3WUI2M1lCd0djeFA3RDJ1UzJXX1FNTzI4aFRYZz0iLCJocmVmIjoiaHR0cHM6Ly9hcH=
+AuYXVnbWVudGNvZGUuY29tL3NldHRpbmdzL2NvZGUtcmV2aWV3P3V0bV9jYW1wYWlnbj1Db2RlK=
+1JldmlldytGcmVlK1RyaWFsXHUwMDI2dXRtX2NvbnRlbnQ9Q29kZStSZXZpZXcrUHJvZHVjdCtV=
+cGRhdGVcdTAwMjZ1dG1fbWVkaXVtPWVtYWlsX2FjdGlvblx1MDAyNnV0bV9zb3VyY2U9Y3VzdG9=
+tZXIuaW8iLCJpbnRlcm5hbCI6Ijk1ZGEwYTA0ZWQyZWFlZDgwNyIsImxpbmtfaWQiOjI2Njl9/a=
+d4216a54977ed36c85f09178a8ce507545eff0d05817b03d10726f7d8f531fe" style=3D"d=
+isplay: inline-block; mso-padding-alt: 0; color: #ffffff; font-family: 'Int=
+er', sans-serif; font-weight: 400; text-decoration: none; line-height: 1.2;=
+ text-align: center; background: #00753c; text-underline-color: #00753c;" c=
+lass=3D"c1k5gqsx"><!--[if mso]><i
+            hidden
+            style=3D"mso-font-width: 100%; mso-text-raise: 125%;"
+            >=E2=80=8B=E2=80=83</i
+          ><![endif]--><span style=3D"mso-text-raise: 62.5%; padding: 10px =
+16px; display: block;">Enable Code Review</span><!--[if mso]><i hidden styl=
+e=3D"mso-font-width: 100%;"
+            >=E2=80=83=E2=80=8B</i
+          ><![endif]--></a></div>
+ =20
+ =20
+  <p style=3D"margin: 16px 0;">Happy coding,</p>
+ =20
+ =20
+  <p style=3D"line-height: 1.2; mso-line-height-alt: 120%; margin: 10px 0px=
+;">The Augment Team =F0=9F=92=99</p>
+  <div style=3D"margin: 24px 0px; mso-para-margin: 0;">
+    <!--[if !mso]><! -->
+    <hr style=3D"border-width: 0; border-top: 1px solid #e5e5e5; margin-top=
+: 0; margin-bottom: 0;" align=3D"center"/>
+    <!-- <![endif]-->
+    <!--[if mso]>
+    <div style=3D"line-height:1;font-size:24px;">=E2=80=8A</div
+      ><table role=3D"none" style=3D"border-top: 1.5px solid #e5e5e5; width=
+: 100%;"  align=3D"center"></table
+        ><div style=3D"line-height:1;font-size:24px;">=E2=80=8A</div><![end=
+if]--></div>
+   =20
+          </div>
+          <!--[if !true]><! --></div>
+      </div>
+        <!-- <![endif]--><!--[if true]></td>
+      <td></td></tr>
+  </table>
+  <![endif]-->
+  </div>
+ =20
+  <div style=3D"background: #f8f7f7;" class=3D"c12b33yt">
+   =20
+  <!--[if true]><table
+    role=3D"none"
+    class=3D"mso"
+    align=3D"left"
+    style=3D"width: 100%; background-color: #f8f7f7;"
+  >
+    <tr>
+      <td></td><td style=3D"width: 640px; background: #fefefe; border-width=
+: 0px 1px 1px; border-style: solid; border-color: #e5e5e5; padding: 0px 20p=
+x;">
+        <![endif]--><!--[if !true]><! --><div style=3D"max-width: 640px; ma=
+rgin-left: auto; margin-right: auto;">
+        <div style=3D"background: #fefefe; border-width: 0px 1px 1px; borde=
+r-style: solid; border-color: #e5e5e5;" class=3D"c1w0zajv">
+          <!-- <![endif]--><div style=3D"padding: 0px 20px; overflow: auto;=
+">
+           =20
+     =20
+  <div style=3D"margin: 0px 0px 20px; text-align: left;" class=3D"covbl52">
+  <a href=3D"https://growth.augmentcode.com/e/c/eyJlbWFpbF9pZCI6ImRnU1YyZ29=
+EQUs3WUI2M1lCd0djeFA3RDJ1UzJXX1FNTzI4aFRYZz0iLCJocmVmIjoiaHR0cHM6Ly93d3cuYX=
+VnbWVudGNvZGUuY29tLz91dG1fY2FtcGFpZ249Q29kZStSZXZpZXcrRnJlZStUcmlhbFx1MDAyN=
+nV0bV9jb250ZW50PUNvZGUrUmV2aWV3K1Byb2R1Y3QrVXBkYXRlXHUwMDI2dXRtX21lZGl1bT1l=
+bWFpbF9hY3Rpb25cdTAwMjZ1dG1fc291cmNlPWN1c3RvbWVyLmlvIiwiaW50ZXJuYWwiOiI5NWR=
+hMGEwNGVkMmVhZWQ4MDciLCJsaW5rX2lkIjoyMDZ9/36d8047439c9486976550ca982a60a224=
+5dd54f43a6ee09aefd20e66e9e39bd0" style=3D"text-decoration: none; display: i=
+nline-block;">
+     =20
+     =20
+       =20
+          <img class=3D"c1x30091" src=3D"https://userimg-assets.customeriom=
+ail.com/images/client-env-175381/aug-word-dark@4x_01K9TC062HR4HB32BF3J39SQT=
+1.png" alt=3D"" width=3D"150" style=3D"vertical-align: middle; max-width: 1=
+00%; width: 150px;"/>
+       =20
+        </a></div>
+ =20
+ =20
+  <p style=3D"color: #6c707e; font-size: 11px; margin: 0px;">You=E2=80=99re=
+ receiving this email because you are a subscriber.</p>
+ =20
+ =20
+  <p style=3D"color: #6c707e; font-size: 11px; margin: 0px;">If you no long=
+er wish to receive this newsletter, <u><a href=3D"https://growth.augmentcod=
+e.com/unsubscribe/dgSV2goDAK7YB63YBwGcxP7D2uS2W_QMO28hTXg=3D" style=3D"colo=
+r: rgb(108, 112, 126);font-weight: 400;text-decoration: none;" class=3D"inl=
+ine-link">unsubscribe here</a></u>.</p>
+ =20
+ =20
+  <p style=3D"color: #6c707e; font-size: 11px; margin: 20px 0px 0px;">=C2=
+=A92025 Augment Computing, Inc.</p>
+ =20
+ =20
+  <p style=3D"color: #6c707e; font-size: 11px; margin: 0px 0px 24px;">395 P=
+age Mill Rd, Palo Alto CA 94306, United States</p>
+ =20
+ =20
+   =20
+     =20
+       =20
+       =20
+          <div style=3D"font-size: 0; text-align: left; overflow: auto;">
+           =20
+     =20
+     =20
+     =20
+     =20
+   =20
+  <span style=3D"display: inline-block; vertical-align: middle; margin: 4px=
+ 8px 4px 0; font-size: 16px;" class=3D"covbl52">
+  <a href=3D"https://growth.augmentcode.com/e/c/eyJlbWFpbF9pZCI6ImRnU1YyZ29=
+EQUs3WUI2M1lCd0djeFA3RDJ1UzJXX1FNTzI4aFRYZz0iLCJocmVmIjoiaHR0cHM6Ly94LmNvbS=
+9hdWdtZW50Y29kZT91dG1fY2FtcGFpZ249Q29kZStSZXZpZXcrRnJlZStUcmlhbFx1MDAyNnV0b=
+V9jb250ZW50PUNvZGUrUmV2aWV3K1Byb2R1Y3QrVXBkYXRlXHUwMDI2dXRtX21lZGl1bT1lbWFp=
+bF9hY3Rpb25cdTAwMjZ1dG1fc291cmNlPWN1c3RvbWVyLmlvIiwiaW50ZXJuYWwiOiI5NWRhMGE=
+wNGVkMmVhZWQ4MDciLCJsaW5rX2lkIjoxOTR9/a64ac1696fa6fc54d4804347f907ded75235a=
+c9c373b9c81886000a48e0eb460" style=3D"text-decoration: none; display: inlin=
+e-block;">
+     =20
+     =20
+       =20
+          <img class=3D"c1x30091" src=3D"https://userimg-assets.customeriom=
+ail.com/images/client-env-175381/X_logo_2023%201_01K9TH4KF5953GQCEFKVQVMKMK=
+=2Epng" alt=3D"x" width=3D"15" style=3D"ve=
+rtical-align: middle; max-width: 10=
+0%; width: 15px;"/>
+       =20
+        </a><!--[if mso]><i
+      hidden
+      style=3D"mso-font-width: 50%;"
+      >=E2=80=8B=E2=80=83</i
+    ><![endif]--></span>
+ =20
+  <span style=3D"display: inline-block; vertical-align: middle; margin: 4px=
+ 8px 4px 0; font-size: 16px;" class=3D"covbl52">
+  <a href=3D"https://growth.augmentcode.com/e/c/eyJlbWFpbF9pZCI6ImRnU1YyZ29=
+EQUs3WUI2M1lCd0djeFA3RDJ1UzJXX1FNTzI4aFRYZz0iLCJocmVmIjoiaHR0cHM6Ly9ic2t5Lm=
+FwcC9wcm9maWxlL2F1Z21lbnRjb2RlLmNvbT91dG1fY2FtcGFpZ249Q29kZStSZXZpZXcrRnJlZ=
+StUcmlhbFx1MDAyNnV0bV9jb250ZW50PUNvZGUrUmV2aWV3K1Byb2R1Y3QrVXBkYXRlXHUwMDI2=
+dXRtX21lZGl1bT1lbWFpbF9hY3Rpb25cdTAwMjZ1dG1fc291cmNlPWN1c3RvbWVyLmlvIiwiaW5=
+0ZXJuYWwiOiI5NWRhMGEwNGVkMmVhZWQ4MDciLCJsaW5rX2lkIjoyNDk1fQ/71ff3739ac2bc0a=
+bfa8f2b3b3c0a2cabc6af779e2d169f03775e3eb922e1bfd1" style=3D"text-decoration=
+: none; display: inline-block;">
+     =20
+     =20
+       =20
+          <img class=3D"c1x30091" src=3D"https://userimg-assets.customeriom=
+ail.com/images/client-env-175381/Bluesky_01K9TH4KF6YC83CHJTE3D4CB23.png" al=
+t=3D"instagram" width=3D"15" style=3D"vertical-align: middle; max-width: 10=
+0%; width: 15px;"/>
+       =20
+        </a><!--[if mso]><i
+      hidden
+      style=3D"mso-font-width: 50%;"
+      >=E2=80=8B=E2=80=83</i
+    ><![endif]--></span>
+ =20
+  <span style=3D"display: inline-block; vertical-align: middle; margin: 4px=
+ 8px 4px 0; font-size: 16px;" class=3D"covbl52">
+  <a href=3D"https://growth.augmentcode.com/e/c/eyJlbWFpbF9pZCI6ImRnU1YyZ29=
+EQUs3WUI2M1lCd0djeFA3RDJ1UzJXX1FNTzI4aFRYZz0iLCJocmVmIjoiaHR0cHM6Ly93d3cubG=
+lua2VkaW4uY29tL2NvbXBhbnkvYXVnbWVudGluYy8_dXRtX2NhbXBhaWduPUNvZGUrUmV2aWV3K=
+0ZyZWUrVHJpYWxcdTAwMjZ1dG1fY29udGVudD1Db2RlK1JldmlldytQcm9kdWN0K1VwZGF0ZVx1=
+MDAyNnV0bV9tZWRpdW09ZW1haWxfYWN0aW9uXHUwMDI2dXRtX3NvdXJjZT1jdXN0b21lci5pbyI=
+sImludGVybmFsIjoiOTVkYTBhMDRlZDJlYWVkODA3IiwibGlua19pZCI6MjQ5Nn0/18985fe996=
+55dd5158dbd72bc427c5d862acb970d2b7c786c8da650c45347ecf" style=3D"text-decor=
+ation: none; display: inline-block;">
+     =20
+     =20
+       =20
+          <img class=3D"c1x30091" src=3D"https://userimg-assets.customeriom=
+ail.com/images/client-env-175381/LinkedIn_01K9TH4KF6D4XCXSGAYT5HC18Z.png" a=
+lt=3D"linkedIn" width=3D"15" style=3D"vertical-align: middle; max-width: 10=
+0%; width: 15px;"/>
+       =20
+        </a><!--[if mso]><i
+      hidden
+      style=3D"mso-font-width: 50%;"
+      >=E2=80=8B=E2=80=83</i
+    ><![endif]--></span>
+ =20
+          </div>
+         =20
+     =20
+       =20
+     =20
+ =20
+  <div style=3D"line-height: 1; height: 1em; font-size: 16px; overflow: hid=
+den;" aria-hidden=3D"true">=E2=80=83</div>
+   =20
+          </div>
+          <!--[if !true]><! --></div>
+      </div>
+        <!-- <![endif]--><!--[if true]></td>
+      <td></td></tr>
+  </table>
+  <![endif]-->
+  </div>
+ =20
+  <div>
+   =20
+  <!--[if true]><table
+    role=3D"none"
+    class=3D"mso"
+    align=3D"left"
+    style=3D"width: 100%;"
+  >
+    <tr>
+      <td></td><td style=3D"width: 640px; padding: 20px;">
+        <![endif]--><!--[if !true]><! --><div style=3D"max-width: 640px; ma=
+rgin-left: auto; margin-right: auto;">
+       =20
+          <!-- <![endif]--><div style=3D"padding: 20px; overflow: auto;">
+           =20
+      <div style=3D"line-height: 1; height: 1em; font-size: 8px; overflow: =
+hidden;" aria-hidden=3D"true">=E2=80=83</div>
+   =20
+          </div>
+          <!--[if !true]><! -->
+      </div>
+        <!-- <![endif]--><!--[if true]></td>
+      <td></td></tr>
+  </table>
+  <![endif]-->
+  </div>
+ =20
+
+       =20
+      </div>
+   =20
+  <img src=3D"https://growth.augmentcode.com/e/o/eyJlbWFpbF9pZCI6ImRnU1YyZ2=
+9EQUs3WUI2M1lCd0djeFA3RDJ1UzJXX1FNTzI4aFRYZz0ifQ=3D=3D" style=3D"height: 1p=
+x !important; max-height: 1px !important; max-width: 1px !important; width:=
+ 1px !important; display: none !important;" alt=3D""/></body></html>
+--a087d2163f06c9b64a6b7a9c00c408b4b7be32e3398d72c7d9df963c70df--
